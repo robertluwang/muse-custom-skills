@@ -41,6 +41,10 @@ Local adaptations worth knowing:
 - `local-muse-video-prompt` has the author's personal defaults removed
   (dialogue accent default, reply-language rule, uninstalled companion
   skill references).
+- `local-explain-video` carries a local amendment (2026-12-19, first
+  blog→video→YouTube run): preflight permission manifest, VM toolchain
+  setup, PNG-overlay captions by default in `compose.sh`, stage timing,
+  standard output bundle, review gate, and YouTube Studio publishing.
 
 ## Dashboard
 

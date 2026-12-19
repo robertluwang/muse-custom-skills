@@ -50,14 +50,18 @@ ffmpeg -y -hide_banner -loglevel error \
 
 VIDEO_TRACK="$TRIMMED"
 if [[ -n "$SRT" && -f "$SRT" ]]; then
-  if ffmpeg -hide_banner -filters 2>/dev/null | grep -q ' subtitles '; then
-    echo "burning captions with libass"
+  # Local amendment (Robert, 2026-12-19): default to the PNG-overlay caption
+  # path. The libass path rendered captions huge and covering slide content
+  # at FontSize=28 on this VM's ffmpeg; PNG overlay is the verified path.
+  # Opt back into libass only with CAPTION_MODE=libass.
+  if [[ "${CAPTION_MODE:-png}" == "libass" ]] && ffmpeg -hide_banner -filters 2>/dev/null | grep -q ' subtitles '; then
+    echo "burning captions with libass (CAPTION_MODE=libass)"
     VIDEO_TRACK="record/captioned.mp4"
     ffmpeg -y -hide_banner -loglevel error -i "$TRIMMED" \
       -vf "subtitles=${SRT}:force_style='FontSize=28,PrimaryColour=&H00FFFFFF&,OutlineColour=&H80000000&,BorderStyle=3,Outline=1,MarginV=60'" \
       -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p -an "$VIDEO_TRACK"
   else
-    echo "no libass in this ffmpeg — rendering caption PNGs and overlaying"
+    echo "rendering caption PNGs and overlaying (default caption path)"
     VIDEO_TRACK="record/captioned.mp4"
     $PYTHON "$HERE/render_captions.py" \
       --srt "$SRT" --project . --input "$TRIMMED" --output "$VIDEO_TRACK"

@@ -9,6 +9,130 @@ The whole point of doing it this way: an HTML deck is code. It diffs, it takes a
 scripted screenshot, it re-renders identically, and one file drives both the
 visuals and the narration text. Drag-and-drop slide tools cannot do that.
 
+## 本地补充 (Robert, 2026-12-19 first full blog→video→YouTube run)
+
+Upstream skill from limin112/min-skill (installed 2026-10-09); the sections
+below the pipeline diagram are upstream. This amendment records what the
+first end-to-end run on this VM actually needed — blog post to published
+YouTube video (https://youtu.be/mNltEhZTYIY, project
+`~/workspace/presentations/audited-six-muse-skills/`). Where this amendment
+and upstream disagree, this amendment wins on this VM.
+
+### Preflight permission manifest — explain before prompting
+
+Before building, tell the user which external connections/downloads the run
+needs and why, so permission prompts are never a surprise. On 2026-12-19 the
+first build stalled because two prompts (playwright.dev,
+speech.platform.bing.com) were declined as unrecognized; after explanation
+both were approved. The manifest:
+
+- **playwright.dev** — one-time download of headless Chromium. Playwright is
+  Microsoft's open-source browser automation; here it only opens the local
+  HTML deck and records its slide animations. Nothing is uploaded, no
+  account involved. Downloaded once, reused every run.
+- **speech.platform.bing.com** — Microsoft Edge TTS, connected per narration
+  render (not a download). Only the narration text goes out.
+- Anything else the run will touch (package installs, fonts) named the same
+  way, before the first prompt fires.
+
+### VM environment — check first, install only what's missing
+
+- Toolchain lives in `~/workspace/presentations/.venv` (playwright, pillow,
+  edge-tts); Chromium binary in `~/.cache/ms-playwright`. Pass
+  `--python ~/workspace/presentations/.venv/bin/python` to `build_video.sh`
+  explicitly — its default `.venv` lookup does not find this path.
+- Edge TTS on this VM needs two fixes, both confined to that venv:
+  `SSL_CERT_FILE` set to the system CA bundle (the egress proxy MITMs TLS
+  and edge-tts pins certifi, which rejects the proxy CA), and a one-line
+  aiohttp patch accepting the proxy stripping `Connection: upgrade` on the
+  101 websocket response. If edge-tts fails with TLS or websocket-upgrade
+  errors, check these two before debugging anything else.
+- ffmpeg is system-wide. Do not reinstall what already works; first-run
+  setup was most of the 2026-12-19 generation time (request 08:32 ET →
+  delivered 09:09 ET, including the approval pause).
+
+### Captions — PNG overlay is the default path
+
+`scripts/compose.sh` now defaults to Pillow-rendered caption PNGs overlaid
+on the video. The libass `subtitles=` path rendered captions huge and
+covering slide content at FontSize=28 on this VM's ffmpeg (observed
+2026-12-19); it is opt-in only via `CAPTION_MODE=libass`. This reverses the
+upstream "libass if present" preference below.
+
+Verification must include a caption-text check, not just timing: the first
+render shipped an SRT spacing bug ("green,two") that only frame inspection
+caught. Grep the SRT for missing spaces after punctuation before burning.
+
+Cue timing is character-weighted estimation, so a caption can land a beat
+before/after the spoken word. Per-slide TTS (one render per slide, exact
+boundaries) is the known fix — proposed, not yet implemented.
+
+### Stage timing — measure, don't feel
+
+Record start/end timestamps per stage (framework/deck, TTS, record,
+compose, verify, upload) in the project directory, e.g. `timings.log`, and
+report them with the deliverable. Generation time was the user's main
+complaint on the first run and nobody could say which stage ate it.
+
+### Standard output bundle
+
+Every finished video ships as a bundle, copied to `~/workspace/your_files/`:
+
+- Final MP4, 1920×1080, burned-in captions, no background music by default
+  (copyright-safe; add BGM only from a clearly royalty-free source).
+- Standalone `.srt` for YouTube subtitle upload.
+- 1280×720 thumbnail PNG. Reuse the source blog's banner when one exists
+  (already text-audited); otherwise generate and audit every string/number
+  in the image word by word before use.
+- `youtube-metadata.md`: primary title (+ alternatives), description with
+  source links (blog, repo, original post), chapters derived from the real
+  recorded timeline (not authored estimates), tags.
+
+Author the deck from the source's local files when available (e.g. the blog
+repo's `index.md`) so every number on screen matches the source exactly.
+
+### Review gate before any upload
+
+Deliver the MP4 in chat for the user's quality review first. No channel
+setup, no upload, until the user explicitly says upload — even if the
+original request said "for YouTube". Approval gates in Steps 1–2 may be
+waived by a terse direct instruction; this one is not.
+
+### Publishing to YouTube
+
+- There is no direct YouTube connector; upload via YouTube Studio
+  (https://studio.youtube.com/) in the browser.
+- Verify the signed-in channel handle matches the target channel before
+  uploading; if a different channel is signed in and cannot be switched,
+  stop and report instead of uploading to the wrong channel. Channel on
+  file: `@dreamcloudca`.
+- Sign-in may need the account email confirmed by the user plus a texted
+  one-time code. Relay codes to the sign-in page only; never store codes or
+  phone numbers in files, skills, or memory.
+- Custom thumbnails require a one-time phone verification (text code) —
+  ask before starting it. Clickable external links in descriptions require
+  the separate advanced-features verification: 6-second face video,
+  government ID, or build channel history (~2 months of active use, then
+  auto-unlock). The user chooses; face/ID steps are done by the user
+  personally via browser takeover, never by the agent. As of 2026-12-19
+  @dreamcloudca chose build-history; unlock check scheduled 2027-02-19.
+- Set exactly what the metadata bundle says: title, description (with
+  chapters), thumbnail, audience (not made for kids unless told otherwise),
+  category, tags, language, English subtitles from the SRT. Visibility as
+  the user specified; do not silently change content if a check flags
+  something — report what it says.
+- After publishing, verify the live page: URL, channel, title, visibility,
+  thumbnail, and whether description links are clickable yet.
+
+### Frame verification checklist
+
+Before calling a video done: ffprobe the final MP4 (resolution, duration,
+audio+video streams); extract frames at start/middle/end and actually view
+them — text fits the frame, no empty right side, captions readable in the
+bottom band and not covering content, on-screen numbers match the source,
+end slide URL correct; `volumedetect` the audio; confirm caption timing
+against the measured voice track with the Playwright lead-in trimmed.
+
 ## Pipeline
 
 ```

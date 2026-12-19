@@ -67,7 +67,7 @@
 | wide-research | 信息搜索 | 🟢 | 2837 B | 多路并行的大范围调研工作流 |
 | workout-planning | AI 创作 | 🟢 | 4214 B | 按目标和身体情况制定训练计划 |
 | local-agent-reach | 编程开发 | 🟢 | 12395 B | Upstream: https://github.com/Panniantong/Agent-Reach (v1.5.0 |
-| local-explain-video | 视频制作 | 🟢 | 9513 B | Turns a concept into a finished narrated video. No digital h |
+| local-explain-video | 视频制作 | 🟢 | 16204 B | Turns a concept into a finished narrated video. No digital h |
 | local-freetoken-bots | 其他 | 🟢 | 8004 B | Pi is the execution layer; Muse, Grokbot and Dot may invoke  |
 | local-handwriting-stand-up | 视频制作 | 🟢 | 9742 B | Input: a phone screen recording of someone writing a word (t |
 | local-human-writing | AI 创作 | 🟢 | 4209 B | Use `muse.connector_search` to find the current connector do |

@@ -23,7 +23,7 @@
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-19T12:24:45.752781+00:00",
+    "generated_at": "2026-12-19T15:16:32.845758+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -1562,8 +1562,8 @@
       "source_dir": "/home/hatch/workspace/custom-skills",
       "description": "Turns a concept into a finished narrated video. No digital human, no avatar — an HTML deck is the source of truth, and everything else is generated from it.",
       "category": "视频制作",
-      "skill_md_bytes": 9513,
-      "skill_md_modified": "2026-10-13T19:51:56.951283+00:00",
+      "skill_md_bytes": 16204,
+      "skill_md_modified": "2026-12-19T15:16:24.337713+00:00",
       "has_scripts": true,
       "has_references": true,
       "has_templates": false,
@@ -1573,7 +1573,7 @@
       "intro_zh": "",
       "source_url": "",
       "call_example": "用 $local-explain-video 帮我处理一下",
-      "context_size_hint_bytes": 9513,
+      "context_size_hint_bytes": 16204,
       "frontmatter_ok": false,
       "last_used": "unknown",
       "use_count": "unknown",

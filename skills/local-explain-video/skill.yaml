@@ -1,6 +1,6 @@
 name: local_explain_video
 title: Local explain video
-description: Build a narrated explainer video from a concept — discussion → structure → HTML slide deck → narration script → TTS voice → subtitles → background music → Playwright screen recording → ffmpeg composite. Use when asked to make a 讲解视频 / explainer / talking-deck video, to turn a topic or article into a narrated video or animated slide deck, or to redo one stage of an existing deck (re-record, re-mix BGM, regenerate captions, swap the voice).
+description: Build a narrated explainer video from a concept — discussion → structure → HTML slide deck → narration script → TTS voice → subtitles → background music → Playwright screen recording → ffmpeg composite, with thumbnail/SRT/YouTube metadata bundle, in-chat review gate, and YouTube Studio publishing. Use when asked to make a 讲解视频 / explainer / talking-deck video, to turn a topic or article into a narrated video or animated slide deck, to publish a video to YouTube, or to redo one stage of an existing deck (re-record, re-mix BGM, regenerate captions, swap the voice).
 include_in_prompt: true
 availability:
   confidential_vm: true
