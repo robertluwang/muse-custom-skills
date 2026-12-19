@@ -1,0 +1,10 @@
+name: local_freetoken_bots
+title: Local freetoken bots
+description: Discover, verify, and maintain zero-priced OpenRouter models for Pi child-agent workflows used by Muse, Grokbot, or Dot. Activates when the user mentions OpenRouter, Pi, free tokens, or free models （免费 token / 免费模型）. Use for Pi installation, free-model discovery, quota-safe Pi fallback, model recommendations, and daily health checks.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

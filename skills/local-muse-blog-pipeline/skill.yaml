@@ -1,0 +1,24 @@
+name: local_muse_blog_pipeline
+title: Local muse blog pipeline
+description: 'Write, illustrate, validate, and publish posts on Robert''s Hugo blogs (artark-ai for tech, life for personal) end to end: pull the repo, scaffold with the repo''s own script, draft with the human-writing skill, generate and fact-check a banner, validate with check-posts.sh, and publish through the GitHub API (git push does not work from this VM). Use whenever the user asks to create, edit, commit, or publish a blog post on either site.'
+category: Writing
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/AGENTS.md Hugo blog bodies entry learned 2026-10-04 for the REM post on life with correction commit 5ec439c
+  - local_muse_blog_pipeline inventory revision d09d2e3b81c64cb1cd93201c70369b7b23a78869e0860715964243dbd634fcf8 whose Validate and Publish steps name the check-posts draft blind spot but contain no paragraph separation or live paragraph count check
+  - MEMORY.md record of the 2026-10-09 artark-ai Pi post verified live with 20 live paragraphs
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Every blog post published in the window reports a source paragraph separation check and a live paragraph count consistent with the source body count, and no published post renders as a single collapsed paragraph.
+    window_days: 30
+  needs_review: false
+  rationale: 'AGENTS.md records the production slip this loop must prevent from recurring: a Hugo body drafted with single newlines rendered as one giant paragraph, check-posts.sh did not catch it, and the fix was correction commit 5ec439c. The current local_muse_blog_pipeline skill covers the check-posts draft blind spot but says nothing about blank line paragraph separation in the source or a paragraph count spot check on the live page, even though the 2026-10-09 Pi post was in practice verified with 20 live paragraphs. This update preserves the full existing pipeline and adds only those two checks, one before validation and one in live verification.'
+  review_after: 2026-11-21T05:34:02.106495+00:00
+  reviewed_at: 2026-10-22T05:34:02.106495+00:00
+  run_id: sirun_21cc9065e8d9421e9be1203d7d698bca

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Local wrapper for Robert's install: free read-only channels only.
+# Disables Exa (free quota rate-limited), optional paid/keyed legs,
+# SearXNG autostart, and Tor autoprobe. Unsets helper-command channels.
+export XKIT_EXA=0
+export XKIT_KEENABLE=0
+export XKIT_SEARXNG_AUTOSTART=0
+export XKIT_TOR_AUTOPROBE=0
+unset XKIT_EXA_API_KEY XKIT_KEENABLE_API_KEY XKIT_AIMLAPI XKIT_AIMLAPI_API_KEY
+unset XKIT_WEIR_CMD XKIT_SYNDICATION_CMD XKIT_SEARXNG_START_CMD
+exec python3 "$(dirname "$0")/../scripts/xkit.py" "$@"

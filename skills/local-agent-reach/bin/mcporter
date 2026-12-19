@@ -1,0 +1,3 @@
+#!/bin/sh
+# Wrapper: mcporter is installed user-locally (npm --prefix ~/.local).
+exec "$HOME/.local/bin/mcporter" "$@"

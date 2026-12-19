@@ -1,0 +1,6 @@
+#!/bin/sh
+# Wrapper: run the Agent Reach CLI from its isolated venv, with the venv's
+# bin and ~/.local/bin on PATH so doctor/upstream probes find yt-dlp and
+# mcporter (Exa search).
+export PATH="$HOME/.agent-reach-venv/bin:$HOME/.local/bin:$PATH"
+exec "$HOME/.agent-reach-venv/bin/agent-reach" "$@"

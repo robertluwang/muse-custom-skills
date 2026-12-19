@@ -1,0 +1,10 @@
+name: local_tech_blog_visual
+title: Local tech blog visual
+description: 'Art-direct and auto-illustrate a technical blog post, system architecture, or whitepaper: generate one cinematic 16:9 tech banner with the exact title plus optional 1:1 spot illustrations, in a restrained developer-tool aesthetic (near-black charcoal, cool blue/violet edge light, emerald deployment accents, precise isometric geometry). Use when the user shares a technical draft and wants illustrations.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

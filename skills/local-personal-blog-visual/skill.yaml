@@ -1,0 +1,10 @@
+name: local_personal_blog_visual
+title: Local personal blog visual
+description: 'Art-direct and auto-illustrate a personal blog post draft: generate one 16:9 cover banner carrying the title plus 2-3 1:1 spot illustrations, all in a minimalist sketchbook style (Morandi earthy palette, crayon/gouache/collage textures, wobbly lines, lazy-offset coloring). Use when the user shares a personal blog draft and wants illustrations.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

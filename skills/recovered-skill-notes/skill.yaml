@@ -1,0 +1,24 @@
+name: recovered_skill_notes
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - recovered-skill-notes references/recovered-0fadc89615fb20e7.md run sirun_b3270efdab084b5492532ccca0577e14
+  - recovered-skill-notes references/recovered-47a01653bdce368b.md run sirun_c54e50eb7bdb4bc6a275e3cde13dca6c
+  - recovered-skill-notes references/recovered-4dc59f83bb9fe3cd.md run sirun_cddf0f6003f64cec869e81a27cdf982c
+  - recovered-skill-notes references/recovered-df97c4cce3221837.md run sirun_2bd34bd9d74146c9986bfba4bcc56505
+  - recovered-skill-notes references/recovered-e9affbf05aa221b6.md run sirun_6a870fd1afcb4fbbade328bb2a802b93
+  - recovered_skill_notes inventory revision 67adf91e7d153c68909ad2f7d166c1f6b24a86efdcfe476d9147f95c72298cf2
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: recovered_skill_notes is absent from the active learned skill inventory at the next audit, recovered_notes_await_review no longer appears as a wake reason, and no later task failure is traced to losing a method that was only in the recovered notes.
+    window_days: 14
+  needs_review: false
+  rationale: Review of the recovered notes is complete and finds no reusable method to move. The main SKILL.md is only a placeholder telling the reader to compare before using, and every reference file read is a lifecycle projection whose own text states that no skill or tool surface changed in that run, with empty added and improved skill lists. Nothing in the nine references adds guidance beyond the current active skills. Retiring this placeholder finishes the review, stops it waking later audits, and brings the active learned count from 10 to 9 without merging the distinct blog visual skills the user explicitly wants kept separate, one for artark-ai and one for life.
+  review_after: 2026-11-05T05:34:02.106495+00:00
+  reviewed_at: 2026-10-22T05:34:02.106495+00:00
+  run_id: sirun_21cc9065e8d9421e9be1203d7d698bca

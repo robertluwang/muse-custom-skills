@@ -1,0 +1,10 @@
+name: local_human_writing
+title: Local human writing
+description: 'Write or polish articles in an authentic human voice with zero AI tone (renwei-writing): draft from scratch from a topic/outline/notes, or edit an existing draft by clearing only real stumbling blocks. Output is English only, 1000-2000 words, with a strict anti-formula checklist. Use when the user wants an article written or rewritten to sound like a real person.'
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true
