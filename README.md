@@ -63,7 +63,11 @@ bash scripts/refresh-inventory.sh   # reruns the read-only inventory
 
 ```bash
 cp -R skills/<skill-folder> ~/workspace/custom-skills/
+chmod +x ~/workspace/custom-skills/<skill-folder>/bin/* 2>/dev/null || true
 ```
+
+(The GitHub API push route does not preserve executable bits, so scripts
+in this repo arrive as 100644; the chmod above restores them.)
 
 Read the skill's `SKILL.md` (and `UPSTREAM.md` when present) before use.
 Skills are instructions plus sometimes code; audit before running.
