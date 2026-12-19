@@ -7,7 +7,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 
 ## Layout
 
-- `skills/` — the 13 custom skills, one folder each, as installed
+- `skills/` — the 23 custom skills, one folder each, as installed
 - `dashboard/` — skill inventory (`inventory.json` + `inventory.md`) that
   feeds the Muse skill management panel space
 - `scripts/refresh-inventory.sh` — regenerate the dashboard inventory
@@ -29,6 +29,16 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 | local-muse-skill-manager | github.com/zhenbai123/muse-skill-manager @ b77c30f | 2026-12-19 |
 | local-muse-video-prompt | github.com/masonmosen/muse-video-prompt-skill @ e184502 | 2026-12-19 |
 | recovered-skill-notes | local recovery notes, no upstream | — |
+| blender-core | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-hardsurface-modeling | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-geometry-nodes | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-sculpting | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-pbr-materials | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-lighting-lookdev | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-rendering | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-export-pipelines | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-asset-qa | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| blender-gaussian-splats | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
 
 Third-party skills keep their upstream `LICENSE` files in their folders.
 Skills with an `UPSTREAM.md` are pinned to the audited commit recorded
@@ -41,6 +51,13 @@ Local adaptations worth knowing:
 - `local-muse-video-prompt` has the author's personal defaults removed
   (dialogue accent default, reply-language rule, uninstalled companion
   skill references).
+- The 10 `blender-*` skills are a subset of EL4CTEO/blender-skills
+  (audited: no network imports; subprocess only in the headless runner).
+  Folder names keep the upstream `blender-` prefix because the runner
+  discovers sibling tools via a `blender-*/scripts` glob. They drive a
+  headless Blender 5.3.1 install (not in this repo; ~1.3 GB under
+  `~/workspace/tools/` on the VM, Cycles CPU only, no MCP/live bridge).
+  `blender-core/SKILL.md` carries the local rules section.
 - `local-explain-video` carries a local amendment (2026-12-19, first
   blog→video→YouTube run): preflight permission manifest, VM toolchain
   setup, PNG-overlay captions by default in `compose.sh`, stage timing,
@@ -49,8 +66,9 @@ Local adaptations worth knowing:
 ## Dashboard
 
 The management panel is a Muse space (slug `ji-neng-guan-li-mian-ban`)
-seeded from `dashboard/inventory.json`: 72 skills at first inventory
-(59 built-in + 13 custom), health 70 green / 2 yellow. The panel supports
+seeded from `dashboard/inventory.json`: 82 skills at the 2026-12-19
+Blender sync (59 built-in + 23 custom), health 80 green / 2 yellow
+(first inventory was 72 skills, 70 green / 2 yellow). The panel supports
 search, category/source/health filters, stars and notes that persist
 across inventory refreshes. It is read-only toward skill files and has
 no auto-refresh schedule.

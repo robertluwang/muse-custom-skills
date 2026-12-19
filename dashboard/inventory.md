@@ -1,8 +1,8 @@
 # Muse 技能盘点报告
 
-- 技能总数：72
-- 健康分布：{'green': 70, 'yellow': 2}
-- 分类分布：{'其他': 26, '编程开发': 5, '办公效率': 7, '信息搜索': 9, '生活服务': 10, '视频制作': 4, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
+- 技能总数：82
+- 健康分布：{'green': 80, 'yellow': 2}
+- 分类分布：{'其他': 34, '编程开发': 6, '办公效率': 7, '信息搜索': 9, '生活服务': 11, '视频制作': 4, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
 - 使用频率：无调用记录来源，标未知，未编造
 
 | 技能 | 分类 | 健康 | 说明文件 | 一句话介绍 |
@@ -66,6 +66,16 @@
 | wearables-comms | 其他 | 🟢 | 17300 B | 通过可穿戴设备打电话发消息 |
 | wide-research | 信息搜索 | 🟢 | 2837 B | 多路并行的大范围调研工作流 |
 | workout-planning | AI 创作 | 🟢 | 4214 B | 按目标和身体情况制定训练计划 |
+| blender-asset-qa | 其他 | 🟢 | 5140 B | Inspect a Blender mesh for z-fighting, floating parts, flipp |
+| blender-core | 其他 | 🟢 | 9328 B | Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. I |
+| blender-export-pipelines | 生活服务 | 🟢 | 5410 B | Export assets to Unity, Unreal, Roblox, Godot or the web in  |
+| blender-gaussian-splats | 其他 | 🟢 | 4053 B | Inspect and import 3D Gaussian splat scans from PLY or SPZ i |
+| blender-geometry-nodes | 编程开发 | 🟢 | 4620 B | Build or debug Blender Geometry Nodes tools, procedural modi |
+| blender-hardsurface-modeling | 其他 | 🟢 | 4905 B | Model hard-surface props, furniture, vehicles and mechanical |
+| blender-lighting-lookdev | 其他 | 🟢 | 4931 B | Set up Blender studio lighting, HDRI environments, three-poi |
+| blender-pbr-materials | 其他 | 🟢 | 6242 B | Build and texture Blender PBR materials. Wire Principled BSD |
+| blender-rendering | 其他 | 🟢 | 6132 B | Render stills, animation frames or previews in Blender Cycle |
+| blender-sculpting | 其他 | 🟢 | 3991 B | Sculpt organic forms and creatures in Blender. Use for multi |
 | local-agent-reach | 编程开发 | 🟢 | 12395 B | Upstream: https://github.com/Panniantong/Agent-Reach (v1.5.0 |
 | local-explain-video | 视频制作 | 🟢 | 16204 B | Turns a concept into a finished narrated video. No digital h |
 | local-freetoken-bots | 其他 | 🟢 | 8004 B | Pi is the execution layer; Muse, Grokbot and Dot may invoke  |
@@ -86,6 +96,16 @@
 
 ## 自定义技能调用示例（一键复制）
 
+- blender-asset-qa：`用 $blender-asset-qa 帮我处理一下`
+- blender-core：`用 $blender-core 帮我处理一下`
+- blender-export-pipelines：`用 $blender-export-pipelines 帮我处理一下`
+- blender-gaussian-splats：`用 $blender-gaussian-splats 帮我处理一下`
+- blender-geometry-nodes：`用 $blender-geometry-nodes 帮我处理一下`
+- blender-hardsurface-modeling：`用 $blender-hardsurface-modeling 帮我处理一下`
+- blender-lighting-lookdev：`用 $blender-lighting-lookdev 帮我处理一下`
+- blender-pbr-materials：`用 $blender-pbr-materials 帮我处理一下`
+- blender-rendering：`用 $blender-rendering 帮我处理一下`
+- blender-sculpting：`用 $blender-sculpting 帮我处理一下`
 - local-agent-reach：`用 $local-agent-reach 帮我处理一下`
 - local-explain-video：`用 $local-explain-video 帮我处理一下`
 - local-freetoken-bots：`用 $local-freetoken-bots 帮我处理一下`
