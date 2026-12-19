@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 82,
+    "total": 83,
     "by_category": {
       "其他": 34,
       "编程开发": 6,
       "办公效率": 7,
       "信息搜索": 9,
       "生活服务": 11,
-      "视频制作": 4,
+      "视频制作": 5,
       "图片设计": 3,
       "自动化": 1,
       "AI 创作": 4,
@@ -15,7 +15,7 @@
       "技能管理": 1
     },
     "by_health": {
-      "green": 80,
+      "green": 81,
       "yellow": 2
     },
     "scanned_dirs": [
@@ -23,7 +23,7 @@
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-19T22:26:58.667535+00:00",
+    "generated_at": "2026-12-19T22:36:15.142050+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -31,12 +31,22 @@
         "skills": [
           "local-explain-video",
           "local-handwriting-stand-up",
+          "motion-prompt",
           "muse-video-prompt-skill"
+        ]
+      },
+      {
+        "topic": "图片提示词",
+        "skills": [
+          "local-handwriting-stand-up",
+          "motion-prompt"
         ]
       }
     ],
     "extras": {
-      "git_projects": [],
+      "git_projects": [
+        "motion-prompt-audit-tmp"
+      ],
       "cron_jobs": [
         "minutely/heartbeat__interval@30m.md"
       ],
@@ -47,7 +57,7 @@
         "MEMORY.md"
       ]
     },
-    "custom_total": 23,
+    "custom_total": 24,
     "system_total": 59
   },
   "skills": [
@@ -1900,6 +1910,31 @@
       "call_example": "用 $local-human-writing 帮我处理一下",
       "context_size_hint_bytes": 4209,
       "frontmatter_ok": false,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "green",
+      "health_reasons": []
+    },
+    {
+      "name": "motion-prompt",
+      "folder": "local-motion-prompt",
+      "path": "/home/hatch/workspace/custom-skills/local-motion-prompt",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "Motion Prompt (showheyohtaki.github.io/motion-prompt) is a numbered library of names for motion-graphics moves, camera moves and transitions, UI components, landing-page and web effects, photo looks and lighting, art styles for image generation, and diagrams and charts for slides, each with a moving sample, a spec of its timings and easing, and dependency-free Canvas 2D code. The main use: open the gallery for the user with the pick command, let them tick what they want, receive their picks, then rebuild exactly those in the project (Canvas, Remotion, CSS/SVG/Lottie, After Effects) or turn them into prompts for video or image models. Use when the user wants to see or choose from the library, e.g. \"open the motion-prompt library\", \"show me the list\", \"what moves are there?\", \"I don''t know the name, let me pick\", \"motion-prompt のライブラリ出して\", \"一覧見せて\", \"どんな演出がある？\", \"分からないから選びたい\"; when they paste picks copied from the gallery; or when they give element numbers, e.g. \"use #012 and #045\", \"今のタイトルを #005 に差し替えて\".",
+      "category": "视频制作",
+      "skill_md_bytes": 17378,
+      "skill_md_modified": "2026-12-19T22:36:10.852754+00:00",
+      "has_scripts": true,
+      "has_references": true,
+      "has_templates": false,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "Motion Prompt (showheyohtaki",
+      "intro_zh": "",
+      "source_url": "",
+      "call_example": "用 $motion-prompt 帮我处理一下",
+      "context_size_hint_bytes": 17378,
+      "frontmatter_ok": true,
       "last_used": "unknown",
       "use_count": "unknown",
       "health": "green",

@@ -7,7 +7,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 
 ## Layout
 
-- `skills/` — the 23 custom skills, one folder each, as installed
+- `skills/` — the 24 custom skills, one folder each, as installed
 - `dashboard/` — skill inventory (`inventory.json` + `inventory.md`) that
   feeds the Muse skill management panel space
 - `scripts/refresh-inventory.sh` — regenerate the dashboard inventory
@@ -39,6 +39,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 | blender-export-pipelines | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
 | blender-asset-qa | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
 | blender-gaussian-splats | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
+| local-motion-prompt | github.com/showheyohtaki/motion-prompt @ 258f5f3 | 2026-12-19 |
 
 Third-party skills keep their upstream `LICENSE` files in their folders.
 Skills with an `UPSTREAM.md` are pinned to the audited commit recorded
@@ -58,6 +59,10 @@ Local adaptations worth knowing:
   headless Blender 5.3.1 install (not in this repo; ~1.3 GB under
   `~/workspace/tools/` on the VM, Cycles CPU only, no MCP/live bridge).
   `blender-core/SKILL.md` carries the local rules section.
+- `local-motion-prompt` is the named-motion library (264 elements)
+  for the video pipeline; the installed copy bundles the pinned
+  `api/v1` snapshot for offline use, excluded here (1,075 files) and
+  restorable from the pinned commit. See its UPSTREAM.md.
 - `local-explain-video` carries local amendments (2026-12-19, first two
   blog→video→YouTube runs): preflight permission manifest, VM toolchain
   setup, PNG-overlay captions by default in `compose.sh`, stage timing,
@@ -69,8 +74,8 @@ Local adaptations worth knowing:
 ## Dashboard
 
 The management panel is a Muse space (slug `ji-neng-guan-li-mian-ban`)
-seeded from `dashboard/inventory.json`: 82 skills at the 2026-12-19
-Blender sync (59 built-in + 23 custom), health 80 green / 2 yellow
+seeded from `dashboard/inventory.json`: 83 skills at the 2026-12-19
+motion-prompt sync (59 built-in + 24 custom), health 81 green / 2 yellow
 (first inventory was 72 skills, 70 green / 2 yellow). The panel supports
 search, category/source/health filters, stars and notes that persist
 across inventory refreshes. It is read-only toward skill files and has

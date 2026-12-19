@@ -1,8 +1,8 @@
 # Muse 技能盘点报告
 
-- 技能总数：82
-- 健康分布：{'green': 80, 'yellow': 2}
-- 分类分布：{'其他': 34, '编程开发': 6, '办公效率': 7, '信息搜索': 9, '生活服务': 11, '视频制作': 4, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
+- 技能总数：83
+- 健康分布：{'green': 81, 'yellow': 2}
+- 分类分布：{'其他': 34, '编程开发': 6, '办公效率': 7, '信息搜索': 9, '生活服务': 11, '视频制作': 5, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
 - 使用频率：无调用记录来源，标未知，未编造
 
 | 技能 | 分类 | 健康 | 说明文件 | 一句话介绍 |
@@ -81,6 +81,7 @@
 | local-freetoken-bots | 其他 | 🟢 | 8004 B | Pi is the execution layer; Muse, Grokbot and Dot may invoke  |
 | local-handwriting-stand-up | 视频制作 | 🟢 | 9742 B | Input: a phone screen recording of someone writing a word (t |
 | local-human-writing | AI 创作 | 🟢 | 4209 B | Use `muse.connector_search` to find the current connector do |
+| motion-prompt | 视频制作 | 🟢 | 17378 B | Motion Prompt (showheyohtaki.github.io/motion-prompt) is a n |
 | local-muse-blog-pipeline | AI 创作 | 🟢 | 7385 B | - Pull the target clone before writing because vault backup  |
 | muse-skill-manager | 技能管理 | 🟢 | 7093 B | 技能管理中心：盘点已装技能、健康体检、生成管理面板 |
 | muse-video-prompt-skill | 视频制作 | 🟢 | 3252 B | Muse 内置视频生成的提示词实战工作流 |
@@ -92,7 +93,8 @@
 
 ## 功能重叠候选（人工确认，不自动判重复）
 
-- 视频生成/提示词：local-explain-video, local-handwriting-stand-up, muse-video-prompt-skill
+- 视频生成/提示词：local-explain-video, local-handwriting-stand-up, motion-prompt, muse-video-prompt-skill
+- 图片提示词：local-handwriting-stand-up, motion-prompt
 
 ## 自定义技能调用示例（一键复制）
 
@@ -111,6 +113,7 @@
 - local-freetoken-bots：`用 $local-freetoken-bots 帮我处理一下`
 - local-handwriting-stand-up：`用 $local-handwriting-stand-up 帮我处理一下`
 - local-human-writing：`用 $local-human-writing 帮我处理一下`
+- motion-prompt：`用 $motion-prompt 帮我处理一下`
 - local-muse-blog-pipeline：`用 $local-muse-blog-pipeline 帮我处理一下`
 - muse-skill-manager：`用 $muse-skill-manager 帮我处理一下`
 - muse-video-prompt-skill：`用 $muse-video-prompt-skill 帮我处理一下`
@@ -122,6 +125,6 @@
 
 ## 附带盘点
 
-- Git 项目：无
+- Git 项目：motion-prompt-audit-tmp
 - 定时任务文件：1 个
 - 全局规则文件：AGENTS.md, SOUL.md, USER.md, MEMORY.md

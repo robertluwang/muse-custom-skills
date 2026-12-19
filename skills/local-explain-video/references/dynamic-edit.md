@@ -67,3 +67,16 @@ then concatenated; chips and captions are burned in one final encode.
   zoom/highlight on key lines, turntable frame count vs render time,
   thumbnail A/B variants, end screen / pinned comment with blog link
   once description links unlock.
+
+## Motion vocabulary (added 2026-12-19)
+
+`local-motion-prompt` (showheyohtaki/motion-prompt @ 258f5f3, MIT,
+offline api snapshot) is the named-move library for this pipeline:
+`motion`/`motion2` for chip/title entrances and transitions,
+`camera`/`camera2` for camera moves and cuts. Use it for the open
+gaps above (segment transitions instead of hard cuts, chip animation
+instead of hard enable windows): `search` per scene, `get` only the
+elements being ported, keep spec durations/easing, carry the MIT
+attribution line into ported code. Robert can also pick from the
+gallery (https://showheyohtaki.github.io/motion-prompt/) and paste
+picks or give numbers like #005 / #043; picks are final, do not swap.
