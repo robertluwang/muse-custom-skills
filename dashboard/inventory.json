@@ -15,15 +15,15 @@
       "技能管理": 1
     },
     "by_health": {
-      "green": 80,
-      "yellow": 2
+      "green": 79,
+      "yellow": 3
     },
     "scanned_dirs": [
       "/opt/muse/skills",
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-19T21:30:58.082683+00:00",
+    "generated_at": "2026-12-19T22:26:43.100592+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -1812,8 +1812,8 @@
       "source_dir": "/home/hatch/workspace/custom-skills",
       "description": "Turns a concept into a finished narrated video. No digital human, no avatar — an HTML deck is the source of truth, and everything else is generated from it.",
       "category": "视频制作",
-      "skill_md_bytes": 16204,
-      "skill_md_modified": "2026-12-19T15:16:24.337713+00:00",
+      "skill_md_bytes": 20678,
+      "skill_md_modified": "2026-12-19T22:26:39.651395+00:00",
       "has_scripts": true,
       "has_references": true,
       "has_templates": false,
@@ -1823,12 +1823,14 @@
       "intro_zh": "",
       "source_url": "",
       "call_example": "用 $local-explain-video 帮我处理一下",
-      "context_size_hint_bytes": 16204,
+      "context_size_hint_bytes": 20678,
       "frontmatter_ok": false,
       "last_used": "unknown",
       "use_count": "unknown",
-      "health": "green",
-      "health_reasons": []
+      "health": "yellow",
+      "health_reasons": [
+        "说明文件较大（20678 字节），注意上下文开销（文件大小不等于实际 Token 消耗）"
+      ]
     },
     {
       "name": "local-freetoken-bots",

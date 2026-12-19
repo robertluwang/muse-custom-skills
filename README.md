@@ -58,10 +58,13 @@ Local adaptations worth knowing:
   headless Blender 5.3.1 install (not in this repo; ~1.3 GB under
   `~/workspace/tools/` on the VM, Cycles CPU only, no MCP/live bridge).
   `blender-core/SKILL.md` carries the local rules section.
-- `local-explain-video` carries a local amendment (2026-12-19, first
-  blog→video→YouTube run): preflight permission manifest, VM toolchain
+- `local-explain-video` carries local amendments (2026-12-19, first two
+  blog→video→YouTube runs): preflight permission manifest, VM toolchain
   setup, PNG-overlay captions by default in `compose.sh`, stage timing,
-  standard output bundle, review gate, and YouTube Studio publishing.
+  standard output bundle, review gate, YouTube Studio publishing, and a
+  dynamic-edit mode (per-segment TTS, GitHub scroll captures, licensed
+  internet clips, Blender turntables, animated terminal, ASS captions)
+  that is now the default for blog→video work.
 
 ## Dashboard
 
