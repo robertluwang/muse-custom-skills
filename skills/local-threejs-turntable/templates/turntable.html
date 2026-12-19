@@ -1,0 +1,105 @@
+<!--
+  local-threejs-turntable template (three.js 0.180.0, MIT; see ../UPSTREAM.md).
+  Deterministic frame contract: window.setTime(t), t in [0,1), renders one
+  frame; window.ready=true when the scene can be stepped. No clocks, no
+  randomness at draw time. Render with ../scripts/render_frames.py, which
+  stages this file next to the skill's vendor/ and serves it over local HTTP
+  (ES modules are CORS-blocked from file://). To make a new product: replace
+  the "product" group below, keep the lighting/floor/setTime scaffolding.
+-->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#0a0d14;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from './vendor/RoundedBoxGeometry.js';
+import { RoomEnvironment } from './vendor/RoomEnvironment.js';
+
+const q=new URLSearchParams(location.search);
+const W=parseInt(q.get('w')||'1280',10), H=parseInt(q.get('h')||'720',10);
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled=true; renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.15;
+document.body.appendChild(renderer.domElement);
+
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0x0a0d14);
+scene.fog=new THREE.Fog(0x0a0d14,9,20);
+const pmrem=new THREE.PMREMGenerator(renderer);
+scene.environment=pmrem.fromScene(new RoomEnvironment(),0.04).texture;
+scene.environmentIntensity=0.55;
+
+const camera=new THREE.PerspectiveCamera(38,W/H,0.1,100);
+
+const matBlack=new THREE.MeshPhysicalMaterial({color:0x15171c,roughness:0.42,metalness:0.25,clearcoat:0.5,clearcoatRoughness:0.35});
+const matLeather=new THREE.MeshStandardMaterial({color:0x1d1a18,roughness:0.92,metalness:0.0});
+const matFabric=new THREE.MeshStandardMaterial({color:0x232830,roughness:1.0,metalness:0.0});
+const matAlu=new THREE.MeshStandardMaterial({color:0xb8bcc4,roughness:0.32,metalness:1.0});
+const matCopper=new THREE.MeshStandardMaterial({color:0xc47b4a,roughness:0.28,metalness:1.0});
+const matDarkMetal=new THREE.MeshStandardMaterial({color:0x3a3f47,roughness:0.45,metalness:0.9});
+
+const product=new THREE.Group(); scene.add(product);
+function add(geo,mat,x=0,y=0,z=0,rx=0,ry=0,rz=0){
+  const m=new THREE.Mesh(geo,mat); m.position.set(x,y,z); m.rotation.set(rx,ry,rz);
+  m.castShadow=true; m.receiveShadow=true; product.add(m); return m;
+}
+// ear cups: oval rounded boxes, cushion torus facing inward, copper ring outside
+for(const s of [-1,1]){
+  const cup=add(new RoundedBoxGeometry(0.34,1.05,0.92,6,0.16),matBlack,s*0.78,0,0);
+  const cushion=add(new THREE.TorusGeometry(0.34,0.13,24,48),matLeather,s*0.58,0,0,0,Math.PI/2,0);
+  cushion.scale.set(1,1.25,1);
+  const inner=add(new THREE.CylinderGeometry(0.30,0.30,0.06,40),matFabric,s*0.60,0,0,0,0,Math.PI/2);
+  inner.scale.set(1,1,1.25);
+  const ring=add(new THREE.TorusGeometry(0.30,0.035,20,56),matCopper,s*0.96,0,0,0,Math.PI/2,0);
+  ring.scale.set(1,1.3,1);
+  const cap=add(new THREE.CylinderGeometry(0.26,0.26,0.05,40),matDarkMetal,s*0.95,0,0,0,0,Math.PI/2);
+  cap.scale.set(1,1,1.3);
+  // yoke + slider
+  add(new RoundedBoxGeometry(0.09,0.85,0.09,4,0.04),matAlu,s*0.82,0.78,0,0,0,s*0.10);
+  add(new RoundedBoxGeometry(0.13,0.34,0.16,4,0.05),matBlack,s*0.88,1.06,0,0,0,s*0.10);
+  // LED dot
+  const led=add(new THREE.SphereGeometry(0.035,16,16),
+    new THREE.MeshStandardMaterial({color:0x061210,emissive:0x2affc4,emissiveIntensity:2.4}),
+    s*0.97,-0.38,0.28);
+}
+// headband: torus arc + leather pad arc
+const band=add(new THREE.TorusGeometry(0.92,0.075,20,72,Math.PI),matBlack,0,0.62,0);
+band.scale.set(1,1.12,1.6);
+const pad=add(new THREE.TorusGeometry(0.86,0.09,20,72,Math.PI*0.62),matLeather,0,0.62,0,0,0,Math.PI*0.19);
+pad.scale.set(1,1.12,1.5);
+product.position.y=0.15;
+
+// floor
+const floor=new THREE.Mesh(new THREE.CircleGeometry(9,64),
+  new THREE.MeshStandardMaterial({color:0x11151f,roughness:0.35,metalness:0.55}));
+floor.rotation.x=-Math.PI/2; floor.position.y=-1.05; floor.receiveShadow=true; scene.add(floor);
+
+// 3-point lighting
+const key=new THREE.DirectionalLight(0xfff1dd,3.2); key.position.set(4,6,4);
+key.castShadow=true; key.shadow.mapSize.set(2048,2048);
+key.shadow.camera.left=-3;key.shadow.camera.right=3;key.shadow.camera.top=3;key.shadow.camera.bottom=-3;
+key.shadow.radius=6; key.shadow.bias=-0.0004; scene.add(key);
+const rim=new THREE.DirectionalLight(0x6fb7ff,2.6); rim.position.set(-5,3,-4); scene.add(rim);
+const fill=new THREE.DirectionalLight(0xffd9c0,0.7); fill.position.set(-3,1.5,5); scene.add(fill);
+scene.add(new THREE.AmbientLight(0x223044,0.5));
+
+window.glInfo=()=>{
+  const gl=renderer.getContext();
+  const ext=gl.getExtension('WEBGL_debug_renderer_info');
+  return {renderer: ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):'unknown',
+          vendor: ext?gl.getParameter(ext.UNMASKED_VENDOR_WEBGL):'unknown',
+          version: gl.getParameter(gl.VERSION)};
+};
+window.setTime=(t)=>{ // t in [0,1): full orbit, gentle height bob
+  const a=-0.65 + t*Math.PI*2;
+  const r=5.1;
+  camera.position.set(Math.sin(a)*r, 1.05+Math.sin(t*Math.PI*2)*0.35, Math.cos(a)*r);
+  camera.lookAt(0,0.25,0);
+  renderer.render(scene,camera);
+};
+window.setTime(0);
+window.ready=true;
+</script></body></html>

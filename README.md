@@ -7,7 +7,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 
 ## Layout
 
-- `skills/` — the 24 custom skills, one folder each, as installed
+- `skills/` — the 28 custom skills, one folder each, as installed
 - `dashboard/` — skill inventory (`inventory.json` + `inventory.md`) that
   feeds the Muse skill management panel space
 - `scripts/refresh-inventory.sh` — regenerate the dashboard inventory
@@ -40,6 +40,10 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 | blender-asset-qa | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
 | blender-gaussian-splats | github.com/EL4CTEO/blender-skills @ 164b01d (v2.1.1, subset 10/28) | 2026-12-19 |
 | local-motion-prompt | github.com/showheyohtaki/motion-prompt @ 258f5f3 | 2026-12-19 |
+| local-threejs-turntable | three.js 0.180.0 vendored (MIT), local SKILL.md/template/scripts | 2026-12-19 |
+| local-hyperframes | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
+| local-hyperframes-cli | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
+| local-hyperframes-registry | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
 
 Third-party skills keep their upstream `LICENSE` files in their folders.
 Skills with an `UPSTREAM.md` are pinned to the audited commit recorded
@@ -63,6 +67,26 @@ Local adaptations worth knowing:
   for the video pipeline; the installed copy bundles the pinned
   `api/v1` snapshot for offline use, excluded here (1,075 files) and
   restorable from the pinned commit. See its UPSTREAM.md.
+- `local-threejs-turntable` vendors the pinned three.js 0.180.0 build
+  (~2 MB in `vendor/`, MIT, SHA-256s in UPSTREAM.md) — the vendored
+  files are the pin, so they are in this repo; no npm, no CDN at render
+  time. Fast headless turntables (~1.3 s/frame at 1280×720) complement
+  Blender Cycles hero renders.
+- The 3 `local-hyperframes*` skills are a subset of
+  heygen-com/hyperframes @ cf5707f (Apache-2.0): core + CLI + registry
+  only. `media-use` was deliberately excluded — it is a HeyGen
+  sign-in/credits funnel that instructs the agent to sign the user in
+  and not volunteer prices; the other upstream skills were not needed.
+  The CLI is npm `hyperframes@0.10.52` exact-pinned under
+  `~/workspace/tools/hyperframes/` on the VM (~124 MB, not in this
+  repo); never floating `npx hyperframes`. Local rules in each
+  SKILL.md: telemetry off (`HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1`,
+  upstream defaults it on and the core skill instructed a usage
+  beacon — that block was replaced), no auth/cloud/share/media-use
+  commands, GSAP/fonts localized per project (CDN by default).
+  Assembly split with ffmpeg is recorded in
+  `local-explain-video/references/dynamic-edit.md`: HyperFrames when
+  motion design matters, ffmpeg for fast turnaround/fallback.
 - `local-explain-video` carries local amendments (2026-12-19, first two
   blog→video→YouTube runs): preflight permission manifest, VM toolchain
   setup, PNG-overlay captions by default in `compose.sh`, stage timing,
@@ -74,8 +98,8 @@ Local adaptations worth knowing:
 ## Dashboard
 
 The management panel is a Muse space (slug `ji-neng-guan-li-mian-ban`)
-seeded from `dashboard/inventory.json`: 83 skills at the 2026-12-19
-motion-prompt sync (59 built-in + 24 custom), health 81 green / 2 yellow
+seeded from `dashboard/inventory.json`: 87 skills at the 2026-12-19
+three.js + HyperFrames sync (59 built-in + 28 custom), health 85 green / 2 yellow
 (first inventory was 72 skills, 70 green / 2 yellow). The panel supports
 search, category/source/health filters, stars and notes that persist
 across inventory refreshes. It is read-only toward skill files and has

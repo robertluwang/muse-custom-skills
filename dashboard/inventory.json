@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 83,
+    "total": 87,
     "by_category": {
-      "其他": 34,
+      "其他": 35,
       "编程开发": 6,
       "办公效率": 7,
       "信息搜索": 9,
       "生活服务": 11,
-      "视频制作": 5,
+      "视频制作": 8,
       "图片设计": 3,
       "自动化": 1,
       "AI 创作": 4,
@@ -15,7 +15,7 @@
       "技能管理": 1
     },
     "by_health": {
-      "green": 81,
+      "green": 85,
       "yellow": 2
     },
     "scanned_dirs": [
@@ -23,7 +23,7 @@
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-19T22:36:15.142050+00:00",
+    "generated_at": "2026-12-19T23:07:48.350737+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -31,8 +31,10 @@
         "skills": [
           "local-explain-video",
           "local-handwriting-stand-up",
+          "hyperframes",
           "motion-prompt",
-          "muse-video-prompt-skill"
+          "muse-video-prompt-skill",
+          "local-threejs-turntable"
         ]
       },
       {
@@ -44,9 +46,7 @@
       }
     ],
     "extras": {
-      "git_projects": [
-        "motion-prompt-audit-tmp"
-      ],
+      "git_projects": [],
       "cron_jobs": [
         "minutely/heartbeat__interval@30m.md"
       ],
@@ -57,7 +57,7 @@
         "MEMORY.md"
       ]
     },
-    "custom_total": 24,
+    "custom_total": 28,
     "system_total": 59
   },
   "skills": [
@@ -1916,6 +1916,81 @@
       "health_reasons": []
     },
     {
+      "name": "hyperframes",
+      "folder": "local-hyperframes",
+      "path": "/home/hatch/workspace/custom-skills/local-hyperframes",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+      "category": "视频制作",
+      "skill_md_bytes": 10448,
+      "skill_md_modified": "2026-12-19T22:48:48.084884+00:00",
+      "has_scripts": true,
+      "has_references": true,
+      "has_templates": false,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "Read first to make, edit, animate or render any video with HyperFrames (HTML ren",
+      "intro_zh": "",
+      "source_url": "",
+      "call_example": "用 $hyperframes 帮我处理一下",
+      "context_size_hint_bytes": 10448,
+      "frontmatter_ok": true,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "green",
+      "health_reasons": []
+    },
+    {
+      "name": "hyperframes-cli",
+      "folder": "local-hyperframes-cli",
+      "path": "/home/hatch/workspace/custom-skills/local-hyperframes-cli",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+      "category": "其他",
+      "skill_md_bytes": 10089,
+      "skill_md_modified": "2026-12-19T22:48:48.092804+00:00",
+      "has_scripts": false,
+      "has_references": true,
+      "has_templates": false,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share",
+      "intro_zh": "",
+      "source_url": "",
+      "call_example": "用 $hyperframes-cli 帮我处理一下",
+      "context_size_hint_bytes": 10089,
+      "frontmatter_ok": true,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "green",
+      "health_reasons": []
+    },
+    {
+      "name": "hyperframes-registry",
+      "folder": "local-hyperframes-registry",
+      "path": "/home/hatch/workspace/custom-skills/local-hyperframes-registry",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
+      "category": "视频制作",
+      "skill_md_bytes": 6611,
+      "skill_md_modified": "2026-12-19T22:48:48.099781+00:00",
+      "has_scripts": false,
+      "has_references": true,
+      "has_templates": false,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "About 450 ready-made HyperFrames blocks and components installed as editable sou",
+      "intro_zh": "",
+      "source_url": "",
+      "call_example": "用 $hyperframes-registry 帮我处理一下",
+      "context_size_hint_bytes": 6611,
+      "frontmatter_ok": true,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "green",
+      "health_reasons": []
+    },
+    {
       "name": "motion-prompt",
       "folder": "local-motion-prompt",
       "path": "/home/hatch/workspace/custom-skills/local-motion-prompt",
@@ -2085,6 +2160,31 @@
       "call_example": "用 $local-tech-blog-visual 帮我处理一下",
       "context_size_hint_bytes": 3564,
       "frontmatter_ok": false,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "green",
+      "health_reasons": []
+    },
+    {
+      "name": "local-threejs-turntable",
+      "folder": "local-threejs-turntable",
+      "path": "/home/hatch/workspace/custom-skills/local-threejs-turntable",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "Fast headless 3D turntables, 3D title scenes, and diagram-style 3D for the video pipeline using pinned three.js 0.180.0 in Playwright Chromium (SwiftShader). Use when a segment needs a rotating product/object, a 3D title, or simple 3D motion graphics and Blender Cycles realism is not required; ~1.3 s/frame at 1280x720 vs ~22 s/frame for Cycles on this VM. Blender stays for hero product realism.",
+      "category": "视频制作",
+      "skill_md_bytes": 6686,
+      "skill_md_modified": "2026-12-19T22:48:06.619756+00:00",
+      "has_scripts": true,
+      "has_references": false,
+      "has_templates": true,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "Fast headless 3D turntables, 3D title scenes, and diagram-style 3D for the video",
+      "intro_zh": "",
+      "source_url": "",
+      "call_example": "用 $local-threejs-turntable 帮我处理一下",
+      "context_size_hint_bytes": 6686,
+      "frontmatter_ok": true,
       "last_used": "unknown",
       "use_count": "unknown",
       "health": "green",

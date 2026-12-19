@@ -47,6 +47,35 @@ then concatenated; chips and captions are burned in one final encode.
   camera back ~1.15–1.3× for 16:9 or the subject crops. Render in
   background while other assets are collected; CPU is the bottleneck
   for everything, so parallel subagents for downloads/captures help.
+- **Three.js turntables (fast option, added 2026-12-19)**:
+  `local-threejs-turntable` (pinned three.js 0.180.0, vendored, MIT)
+  renders deterministic `window.setTime(t)` frames in headless
+  Chromium (SwiftShader) at ~1.3 s/frame at 1280×720 vs ~22 s/frame
+  for Blender Cycles at 854×480 — a 10 s / 24 fps turntable in ~5 min
+  at full frame rate, no minterpolate/ping-pong. Use it for fast
+  turntables, 3D title scenes, and diagram-style 3D; keep Blender for
+  hero realism (Three.js output is clean but stylized: flat materials,
+  weak shadows, no DOF/GI). The MP4 drops in as a segment visual like
+  any other, in either assembly layer below.
+- **Assembly split — ffmpeg vs HyperFrames (kept both, 2026-12-19)**:
+  Robert's call after the trial: keep ffmpeg, Three.js, and
+  HyperFrames. HyperFrames (`local-hyperframes` + `-cli` +
+  `-registry`, pinned @ cf5707f, Apache-2.0; CLI `hyperframes@0.10.52`
+  at `~/workspace/tools/hyperframes`, never floating npx) when motion
+  design matters — crossfades/transitions, animated GSAP chips,
+  word-level captions; ffmpeg for fast turnaround and as fallback
+  (segment concat + ASS burn is minutes, not a browser render).
+  Trial evidence (Blender video rebuilt as a composition): 133.77 s
+  at 1920×1080 rendered in 12m04s via the screenshot capture path
+  (BeginFrame did not engage with our Chromium); 3 crossfades and
+  animated chips worked. Gotchas: set a short `TMPDIR` (`~/.hf-tmp`) —
+  `/tmp` here is a 512 MB tmpfs and refuses; localize GSAP and fonts
+  into the project (CDN by default, no CDN at render); always
+  `HYPERFRAMES_NO_TELEMETRY=1 DO_NOT_TRACK=1`; never auth/cloud/share/
+  media-use (HeyGen funnel, excluded from install). Fixes still owed
+  from the trial: 3-line caption cues can overlap the chip (cap cue
+  lines / move chip up), and output measured −13.2 LUFS — loudnorm
+  to −16 after render or set levels in the composition.
 - **Animated terminal**: PIL frame sequence (typewriter commands, lines
   timed to narration beats) → ffmpeg. Replay real command output from
   the work being described, not invented output.
@@ -63,10 +92,11 @@ then concatenated; chips and captions are burned in one final encode.
   (youtube.com/oembed?url=...&format=json) confirms title/author when
   the watch page itself will not fetch.
 - **Still open / improve next**: BGM (none yet, copyright-safe default),
-  chip fade in/out (currently hard enable windows), scroll capture
-  zoom/highlight on key lines, turntable frame count vs render time,
-  thumbnail A/B variants, end screen / pinned comment with blog link
-  once description links unlock.
+  chip fade in/out on the ffmpeg path (hard enable windows; solved in
+  HyperFrames), HyperFrames caption-overlap + loudness fixes above,
+  scroll capture zoom/highlight on key lines, turntable frame count vs
+  render time, thumbnail A/B variants, end screen / pinned comment
+  with blog link once description links unlock.
 
 ## Motion vocabulary (added 2026-12-19)
 
