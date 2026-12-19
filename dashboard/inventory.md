@@ -1,7 +1,7 @@
 # Muse 技能盘点报告
 
 - 技能总数：82
-- 健康分布：{'green': 79, 'yellow': 3}
+- 健康分布：{'green': 80, 'yellow': 2}
 - 分类分布：{'其他': 34, '编程开发': 6, '办公效率': 7, '信息搜索': 9, '生活服务': 11, '视频制作': 4, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
 - 使用频率：无调用记录来源，标未知，未编造
 
@@ -77,7 +77,7 @@
 | blender-rendering | 其他 | 🟢 | 6132 B | Render stills, animation frames or previews in Blender Cycle |
 | blender-sculpting | 其他 | 🟢 | 3991 B | Sculpt organic forms and creatures in Blender. Use for multi |
 | local-agent-reach | 编程开发 | 🟢 | 12395 B | Upstream: https://github.com/Panniantong/Agent-Reach (v1.5.0 |
-| local-explain-video | 视频制作 | 🟡 | 20678 B | Turns a concept into a finished narrated video. No digital h |
+| local-explain-video | 视频制作 | 🟢 | 17179 B | Turns a concept into a finished narrated video. No digital h |
 | local-freetoken-bots | 其他 | 🟢 | 8004 B | Pi is the execution layer; Muse, Grokbot and Dot may invoke  |
 | local-handwriting-stand-up | 视频制作 | 🟢 | 9742 B | Input: a phone screen recording of someone writing a word (t |
 | local-human-writing | AI 创作 | 🟢 | 4209 B | Use `muse.connector_search` to find the current connector do |
