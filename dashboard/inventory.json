@@ -1,8 +1,8 @@
 {
   "summary": {
-    "total": 87,
+    "total": 88,
     "by_category": {
-      "其他": 35,
+      "其他": 36,
       "编程开发": 6,
       "办公效率": 7,
       "信息搜索": 9,
@@ -15,7 +15,7 @@
       "技能管理": 1
     },
     "by_health": {
-      "green": 85,
+      "green": 86,
       "yellow": 2
     },
     "scanned_dirs": [
@@ -23,7 +23,7 @@
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-19T23:07:48.350737+00:00",
+    "generated_at": "2026-12-20T03:43:26.132772+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -57,7 +57,7 @@
         "MEMORY.md"
       ]
     },
-    "custom_total": 28,
+    "custom_total": 29,
     "system_total": 59
   },
   "skills": [
@@ -1984,6 +1984,31 @@
       "source_url": "",
       "call_example": "用 $hyperframes-registry 帮我处理一下",
       "context_size_hint_bytes": 6611,
+      "frontmatter_ok": true,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "green",
+      "health_reasons": []
+    },
+    {
+      "name": "local-maiyulao-cad",
+      "folder": "local-maiyulao-cad",
+      "path": "/home/hatch/workspace/custom-skills/local-maiyulao-cad",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "Directly render, inspect, query, measure, audit, diff and annotate AutoCAD DWG/DXF drawings (and .dst sheet sets) on this VM with pinned maiyulao-cad v11.6.0, a pure-Rust local tool — no AutoCAD/ODA, drawings never upload. Use when Robert shares a .dwg/.dxf/.dst/.dwt/.dws file or asks to view/render/convert a CAD drawing to PNG/JPG/PDF/SVG, count blocks, measure lengths/areas, check faked dimensions, compare revisions, split sheets, or create/edit a drawing. Not for STEP/STL/3D CAD (use blender-* skills).",
+      "category": "其他",
+      "skill_md_bytes": 4925,
+      "skill_md_modified": "2026-12-20T03:35:08.097157+00:00",
+      "has_scripts": false,
+      "has_references": false,
+      "has_templates": false,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "Directly render, inspect, query, measure, audit, diff and annotate AutoCAD DWG/D",
+      "intro_zh": "",
+      "source_url": "",
+      "call_example": "用 $local-maiyulao-cad 帮我处理一下",
+      "context_size_hint_bytes": 4925,
       "frontmatter_ok": true,
       "last_used": "unknown",
       "use_count": "unknown",

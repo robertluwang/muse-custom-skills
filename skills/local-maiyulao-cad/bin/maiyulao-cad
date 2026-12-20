@@ -1,0 +1,20 @@
+#!/bin/sh
+# Pinned maiyulao-cad v11.6.0 wrapper (local-maiyulao-cad skill).
+# Verifies the binary's SHA-256 before exec; refuses to run on mismatch.
+# Provenance: UPSTREAM.md in this skill folder. No auto-update, ever.
+set -eu
+BIN="$HOME/workspace/tools/maiyulao-cad/v11.6.0/maiyulao-cad"
+EXPECTED="80d3eae69431f4a213e22706ae17ab5519f6d75d93a0a3eab22c64b9120888da"
+if [ ! -x "$BIN" ]; then
+  echo "maiyulao-cad: pinned binary missing at $BIN" >&2
+  echo "See ~/workspace/custom-skills/local-maiyulao-cad/UPSTREAM.md" >&2
+  exit 1
+fi
+ACTUAL="$(sha256sum "$BIN" | awk '{print $1}')"
+if [ "$ACTUAL" != "$EXPECTED" ]; then
+  echo "maiyulao-cad: SHA-256 mismatch, refusing to run" >&2
+  echo "  expected $EXPECTED" >&2
+  echo "  actual   $ACTUAL" >&2
+  exit 1
+fi
+exec "$BIN" "$@"

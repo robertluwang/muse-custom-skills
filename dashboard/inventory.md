@@ -1,8 +1,8 @@
 # Muse 技能盘点报告
 
-- 技能总数：87
-- 健康分布：{'green': 85, 'yellow': 2}
-- 分类分布：{'其他': 35, '编程开发': 6, '办公效率': 7, '信息搜索': 9, '生活服务': 11, '视频制作': 8, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
+- 技能总数：88
+- 健康分布：{'green': 86, 'yellow': 2}
+- 分类分布：{'其他': 36, '编程开发': 6, '办公效率': 7, '信息搜索': 9, '生活服务': 11, '视频制作': 8, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
 - 使用频率：无调用记录来源，标未知，未编造
 
 | 技能 | 分类 | 健康 | 说明文件 | 一句话介绍 |
@@ -84,6 +84,7 @@
 | hyperframes | 视频制作 | 🟢 | 10448 B | Read first to make, edit, animate or render any video with H |
 | hyperframes-cli | 其他 | 🟢 | 10089 B | HyperFrames CLI - scaffold, check frames, edit timelines, pr |
 | hyperframes-registry | 视频制作 | 🟢 | 6611 B | About 450 ready-made HyperFrames blocks and components insta |
+| local-maiyulao-cad | 其他 | 🟢 | 4925 B | Directly render, inspect, query, measure, audit, diff and an |
 | motion-prompt | 视频制作 | 🟢 | 17378 B | Motion Prompt (showheyohtaki.github.io/motion-prompt) is a n |
 | local-muse-blog-pipeline | AI 创作 | 🟢 | 7385 B | - Pull the target clone before writing because vault backup  |
 | muse-skill-manager | 技能管理 | 🟢 | 7093 B | 技能管理中心：盘点已装技能、健康体检、生成管理面板 |
@@ -120,6 +121,7 @@
 - hyperframes：`用 $hyperframes 帮我处理一下`
 - hyperframes-cli：`用 $hyperframes-cli 帮我处理一下`
 - hyperframes-registry：`用 $hyperframes-registry 帮我处理一下`
+- local-maiyulao-cad：`用 $local-maiyulao-cad 帮我处理一下`
 - motion-prompt：`用 $motion-prompt 帮我处理一下`
 - local-muse-blog-pipeline：`用 $local-muse-blog-pipeline 帮我处理一下`
 - muse-skill-manager：`用 $muse-skill-manager 帮我处理一下`

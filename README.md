@@ -7,7 +7,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 
 ## Layout
 
-- `skills/` — the 28 custom skills, one folder each, as installed
+- `skills/` — the 29 custom skills, one folder each, as installed
 - `dashboard/` — skill inventory (`inventory.json` + `inventory.md`) that
   feeds the Muse skill management panel space
 - `scripts/refresh-inventory.sh` — regenerate the dashboard inventory
@@ -44,6 +44,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 | local-hyperframes | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
 | local-hyperframes-cli | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
 | local-hyperframes-registry | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
+| local-maiyulao-cad | github.com/daugf2527/maiyulao-cad @ 6a10cc4 (v11.6.0, MIT) | 2026-12-19 |
 
 Third-party skills keep their upstream `LICENSE` files in their folders.
 Skills with an `UPSTREAM.md` are pinned to the audited commit recorded
@@ -87,6 +88,21 @@ Local adaptations worth knowing:
   Assembly split with ffmpeg is recorded in
   `local-explain-video/references/dynamic-edit.md`: HyperFrames when
   motion design matters, ffmpeg for fast turnaround/fallback.
+- `local-maiyulao-cad` renders/inspects/measures/audits DWG/DXF/DST
+  drawings directly (pure Rust, no AutoCAD/ODA). Audited @ 6a10cc4:
+  no network crates/sockets or telemetry in source; subprocess only
+  `fc-match` for CJK fonts, plus env-gated OCR/accore sidecars the
+  local SKILL.md forbids without approval; XREF strict-dir sandbox by
+  default. SKILL.md was rewritten for this VM (upstream's bundled
+  skill text was stale at v11.4.0 and its pipe-to-shell install route
+  was not used); CLI only, no MCP registration. The binary is the
+  official v11.6.0 linux-x86_64 release, verified against the
+  published SHA256SUMS, kept under
+  `~/workspace/tools/maiyulao-cad/v11.6.0/` on the VM (not in this
+  repo); `bin/maiyulao-cad` re-verifies its SHA-256 before every
+  exec. Provenance gap, recorded in UPSTREAM.md: the binary's
+  build_id (`nogit-d68df442`) ties it to the audited commit by
+  version + published checksums, not byte-for-byte.
 - `local-explain-video` carries local amendments (2026-12-19, first two
   blog→video→YouTube runs): preflight permission manifest, VM toolchain
   setup, PNG-overlay captions by default in `compose.sh`, stage timing,
@@ -98,8 +114,8 @@ Local adaptations worth knowing:
 ## Dashboard
 
 The management panel is a Muse space (slug `ji-neng-guan-li-mian-ban`)
-seeded from `dashboard/inventory.json`: 87 skills at the 2026-12-19
-three.js + HyperFrames sync (59 built-in + 28 custom), health 85 green / 2 yellow
+seeded from `dashboard/inventory.json`: 88 skills at the 2026-12-19
+maiyulao-cad sync (59 built-in + 29 custom), health 86 green / 2 yellow
 (first inventory was 72 skills, 70 green / 2 yellow). The panel supports
 search, category/source/health filters, stars and notes that persist
 across inventory refreshes. It is read-only toward skill files and has
