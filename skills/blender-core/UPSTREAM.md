@@ -15,5 +15,9 @@
   symlinked as ~/.local/bin/blender. Headless/background only on this VM
   (no GPU; Cycles CPU; BAS_SKIP_GPU=1 for GPU-dependent checks).
 - Local changes: none to upstream files except blender-core/SKILL.md
-  (appended local rules section). Upgrade = diff + re-audit, no blind pulls.
+  (appended local rules section) and the added local file
+  references/local-modeling-checklist.md (2026-12-19, modeling-discipline
+  gates adapted from Semichenko's X article on Claude+Blender workflow;
+  paraphrased, no MCP/generator added). Upgrade = diff + re-audit, no
+  blind pulls.
 - Rollback: delete this folder (and sibling blender-* folders + Blender dir).

@@ -112,3 +112,13 @@ For WSL and Git Bash, the runner translates known path flags. Nested JSON values
   or ask before installing more skills.
 - Provenance/pin/rollback: see UPSTREAM.md in each blender-* folder.
   Upgrade = diff + re-audit; no blind pulls, no npm/npx installer.
+- Modeling discipline (local amendment, 2026-12-19): for every new modeled
+  asset or scene, follow
+  [references/local-modeling-checklist.md](references/local-modeling-checklist.md)
+  — route by object (code for ruler-measurable, generator/scan/stylized
+  only for organic, with user approval before any paid generator),
+  orthographic measurable reference, `parts.json` numbers before geometry,
+  one part at a time with a render loop, quantitative render-vs-reference
+  scoring (proportion ratios, occupancy, gap mm), a separate critic who
+  did not build the asset, and user approval before long final renders.
+  Skip a gate only by recording why in the project notes.
