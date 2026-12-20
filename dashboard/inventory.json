@@ -23,7 +23,7 @@
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-20T04:25:33.824512+00:00",
+    "generated_at": "2026-12-20T04:36:09.706857+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -1572,8 +1572,8 @@
       "source_dir": "/home/hatch/workspace/custom-skills",
       "description": "Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. Inspect a .blend, find tools, resolve API errors or plan a complete project from blockout or generated mesh to a game-ready character, baked prop with LODs, or finished shot.",
       "category": "其他",
-      "skill_md_bytes": 10003,
-      "skill_md_modified": "2026-12-20T04:20:18.090077+00:00",
+      "skill_md_bytes": 10168,
+      "skill_md_modified": "2026-12-20T04:35:50.329119+00:00",
       "has_scripts": true,
       "has_references": true,
       "has_templates": false,
@@ -1583,7 +1583,7 @@
       "intro_zh": "",
       "source_url": "",
       "call_example": "用 $blender-core 帮我处理一下",
-      "context_size_hint_bytes": 10003,
+      "context_size_hint_bytes": 10168,
       "frontmatter_ok": true,
       "last_used": "unknown",
       "use_count": "unknown",

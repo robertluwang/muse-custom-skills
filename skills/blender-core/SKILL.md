@@ -118,7 +118,10 @@ For WSL and Git Bash, the runner translates known path flags. Nested JSON values
   — route by object (code for ruler-measurable, generator/scan/stylized
   only for organic, with user approval before any paid generator),
   orthographic measurable reference, `parts.json` numbers before geometry,
-  one part at a time with a render loop, quantitative render-vs-reference
-  scoring (proportion ratios, occupancy, gap mm), a separate critic who
-  did not build the asset, and user approval before long final renders.
+  one part at a time with a capped render/critique loop (default ≤3
+  rounds/part, ≤6/asset, stop-and-ask at the cap), a blockout director
+  check before detail spend, quantitative render-vs-reference scoring
+  (proportion ratios, occupancy, gap mm) logged in the project's `QA.md`,
+  a separate critic who did not build the asset, and user approval before
+  long final renders.
   Skip a gate only by recording why in the project notes.

@@ -17,7 +17,8 @@
 - Local changes: none to upstream files except blender-core/SKILL.md
   (appended local rules section) and the added local file
   references/local-modeling-checklist.md (2026-12-19, modeling-discipline
-  gates adapted from Semichenko's X article on Claude+Blender workflow;
-  paraphrased, no MCP/generator added). Upgrade = diff + re-audit, no
+  gates adapted from Semichenko's Claude+Blender and Movez's GPT/Codex 3D
+  X articles — workflow only, Muse remains the 3D route; paraphrased, no
+  MCP/generator added). Upgrade = diff + re-audit, no
   blind pulls.
 - Rollback: delete this folder (and sibling blender-* folders + Blender dir).

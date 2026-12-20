@@ -5,9 +5,14 @@ gaps found by comparing the installed 10-skill subset against the workflow
 in Semichenko's X article "How to Make 3D in Blender With Claude"
 (https://x.com/semichenkko/status/2125607927939551327, 2026-11-25):
 measurable reference intake, numbers-before-geometry, quantitative
-render-vs-reference scoring, and builder/critic separation. Rules below are
-paraphrased and adapted to this VM (headless Blender 5.3.1, Cycles CPU, no
-MCP bridge, no 3D generator installed). No new installs, no paid services.
+render-vs-reference scoring, and builder/critic separation. Extended the
+same day with three workflow ideas from Movez's X article on GPT/Codex 3D
+studios (https://x.com/0xMovez/status/2133949526553567667, 2026-12-18):
+a critique-loop cap, an early blockout director check, and a `QA.md` log.
+Rules below are paraphrased and adapted to this VM (headless Blender
+5.3.1, Cycles CPU, no MCP bridge, no 3D generator installed, Muse is the
+3D route — Claude/Codex posts are workflow references only). No new
+installs, no paid services.
 
 Use this checklist for every new modeled asset or scene. Skip a gate only
 by recording why in the project notes.
@@ -72,6 +77,17 @@ per part; totals must agree with Gate 1.
 - [ ] Passes in order: blockout (proportions/silhouette) → shapes →
       bevels/edges → materials → lighting. Preview render after each pass;
       fix before moving on.
+- [ ] Blockout director check: at the blockout milestone — before shapes,
+      bevels, or materials spend — show front/side/three-quarter previews
+      for director notes. For a scene or hero asset, pause for the user's
+      direction; for a small repeat prop, the Gate 5 critic may approve.
+      Proportions are cheap to change here and expensive later.
+- [ ] Loop cap agreed at Gate 0 and written in `QA.md`: default at most
+      3 critique rounds per part and 6 per asset/scene, or a stated
+      time-box, whichever comes first. Stop earlier if the Gate 4 score
+      does not improve for 2 consecutive rounds. At the cap, stop and ask
+      the user with the score sheet — never silently keep looping,
+      restart from scratch, or raise the cap unilaterally.
 - [ ] Complex parts get a fresh context (subagent or new session) so the
       whole asset is not re-rendered and re-described on every fix.
 - [ ] Assembly check after joining parts: gap between each part and its
@@ -117,10 +133,20 @@ the score sheet in the project notes:
 - [ ] Final delivery reopens the saved scene/export and verifies it
       (dimensions, materials, frame count) instead of trusting the build log.
 
-## Gate 6 — Compound the rules
+## Gate 6 — QA.md log, compound the rules
 
-- [ ] Mistakes and fixes from this build are appended to the project
-      notes so the next build does not repeat them.
+Keep `QA.md` in the project folder from Gate 0 onward. Append one row per
+critique round; never rewrite earlier rows.
+
+| Round | Render files | Score (Gate 4) | Critic problems (≤5) | Fixes applied | Time |
+|---|---|---|---|---|---|
+| 0 (blockout) | | | | | |
+
+- [ ] `QA.md` header records the route (Gate 0), loop cap/time-box,
+      reference files, and known dimensions, so any later session can
+      resume without re-asking.
+- [ ] Mistakes and fixes from this build are appended to `QA.md` /
+      project notes so the next build does not repeat them.
 - [ ] A lesson that recurs across projects is proposed as an amendment to
       this checklist (user approves; pinned upstream files stay untouched
       except the marked local sections).

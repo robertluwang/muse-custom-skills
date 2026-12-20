@@ -67,7 +67,7 @@
 | wide-research | 信息搜索 | 🟢 | 2837 B | 多路并行的大范围调研工作流 |
 | workout-planning | AI 创作 | 🟢 | 4214 B | 按目标和身体情况制定训练计划 |
 | blender-asset-qa | 其他 | 🟢 | 5140 B | Inspect a Blender mesh for z-fighting, floating parts, flipp |
-| blender-core | 其他 | 🟢 | 10003 B | Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. I |
+| blender-core | 其他 | 🟢 | 10168 B | Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. I |
 | blender-export-pipelines | 生活服务 | 🟢 | 5410 B | Export assets to Unity, Unreal, Roblox, Godot or the web in  |
 | blender-gaussian-splats | 其他 | 🟢 | 4053 B | Inspect and import 3D Gaussian splat scans from PLY or SPZ i |
 | blender-geometry-nodes | 编程开发 | 🟢 | 4620 B | Build or debug Blender Geometry Nodes tools, procedural modi |
