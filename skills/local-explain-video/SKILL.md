@@ -149,6 +149,23 @@ terminal replaying real output; ASS captions with explicit PlayRes
 1920×1080; loudnorm I=-16; verify frames at segment midpoints and
 check on-screen content against narration (fast repos move).
 
+### Scene components + quality gates — OpenMontage-borrowed (2026-12-21)
+
+Concepts from the OpenMontage review, implemented independently
+(upstream is AGPL-3.0; nothing copied). Full detail:
+`references/scene-components.md` — read it when a segment needs a
+data visual or before composing. Headlines: own-code comparison /
+KPI / bar-chart components (`references/scene-components.css`,
+deck-variable based, animate on `.slide.active`); pre-compose
+slideshow-risk checklist (motion source per segment, still ratio
+≤ ~1/3, no adjacent same-grammar segments, frame filled, caption
+band clear); post-render gate `scripts/self_review.py` (ffprobe,
+audio levels, sampled black frames, SRT sanity, cue-start frame —
+captions fully opaque at cue start, no dim fade-in; exit 1 means
+fix before presenting, then still view the frames); Piper offline
+TTS fallback via `scripts/tts_piper.py` (never downloads; Edge TTS
+remains default; installing piper/voice needs Robert's approval).
+
 ## Pipeline
 
 ```

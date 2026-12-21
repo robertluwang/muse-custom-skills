@@ -1,0 +1,68 @@
+/* Scene components for explain-video decks (added 2026-12-21).
+   Concept inspired by OpenMontage review 2026-12-21, implemented
+   independently — no upstream code. Paste into a deck's <style> or
+   link it; uses the deck template's CSS variables (--ink, --paper,
+   --muted, --line, --accent, --ok) with fallbacks.
+   Animation triggers: elements animate when they (or an ancestor
+   .slide) get .in / .active, matching deck-template conventions. */
+
+/* --- Comparison: two panels, before/after, floating vs pinned --- */
+.cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 2vw; width: 100%; }
+.cmp-panel {
+  background: #fff; border: 1px solid var(--line, #d9d1c4); border-radius: 3px;
+  padding: 2.6vh 1.6vw; opacity: 0; transform: translateY(14px);
+  transition: opacity 480ms ease, transform 480ms cubic-bezier(.22,1,.36,1);
+}
+.cmp-panel.bad  { border-top: 4px solid #c0392b; }
+.cmp-panel.good { border-top: 4px solid var(--ok, #2a9d8f); }
+.slide.active .cmp-panel, .cmp-panel.in { opacity: 1; transform: none; }
+.slide.active .cmp-panel:nth-child(2) { transition-delay: 220ms; }
+.cmp-panel .cmp-label {
+  font-family: "JetBrains Mono", monospace; font-size: 1vw;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--muted, #8a8478);
+}
+.cmp-panel .cmp-value { font-size: 3.4vw; font-weight: 700; line-height: 1.1; margin: .6vh 0; }
+.cmp-panel.bad .cmp-value { color: #c0392b; }
+.cmp-panel.good .cmp-value { color: var(--ok, #2a9d8f); }
+.cmp-panel .cmp-note { font-size: 1.3vw; color: var(--muted, #8a8478); line-height: 1.45; }
+
+/* --- KPI / stat reveal row --- */
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(16vw, 1fr)); gap: 1.6vw; width: 100%; }
+.kpi {
+  background: #fff; border: 1px solid var(--line, #d9d1c4); border-radius: 3px;
+  padding: 2.4vh 1.4vw; opacity: 0; transform: translateY(14px) scale(.98);
+  transition: opacity 450ms ease, transform 450ms cubic-bezier(.22,1,.36,1);
+}
+.slide.active .kpi, .kpi.in { opacity: 1; transform: none; }
+.slide.active .kpi:nth-child(2) { transition-delay: 160ms; }
+.slide.active .kpi:nth-child(3) { transition-delay: 320ms; }
+.slide.active .kpi:nth-child(4) { transition-delay: 480ms; }
+.kpi .kpi-num { font-size: 3.6vw; font-weight: 700; color: var(--accent, #e85d04); line-height: 1.05; }
+.kpi .kpi-unit { font-size: 1.5vw; font-weight: 600; color: var(--muted, #8a8478); }
+.kpi .kpi-label {
+  font-family: "JetBrains Mono", monospace; font-size: .95vw;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--muted, #8a8478);
+  margin-top: .8vh;
+}
+/* Optional count-up: add data-count="124" data-decimals="0" to .kpi-num
+   and include the JS snippet from scene-components.md. Without JS the
+   authored number shows as-is (never leave it blank in markup). */
+
+/* --- Horizontal bar chart (pure CSS, values in markup) --- */
+.bars { display: flex; flex-direction: column; gap: 1.8vh; width: 100%; }
+.bar-row { display: grid; grid-template-columns: 18vw 1fr 10vw; align-items: center; gap: 1.2vw; }
+.bar-row .bar-name { font-size: 1.35vw; text-align: right; color: var(--ink, #0e1114); }
+.bar-track { height: 3.4vh; background: rgba(14,17,20,.07); border-radius: 2px; overflow: hidden; }
+.bar-fill {
+  height: 100%; width: 0; background: var(--accent, #e85d04); border-radius: 2px;
+  transition: width 900ms cubic-bezier(.22,1,.36,1);
+}
+.bar-fill.alt { background: var(--ok, #2a9d8f); }
+.bar-fill.dim { background: var(--muted, #8a8478); }
+/* Set the target with style="--w:72%" on .bar-fill. */
+.slide.active .bar-fill, .bar-fill.in { width: var(--w, 50%); }
+.slide.active .bar-row:nth-child(2) .bar-fill { transition-delay: 150ms; }
+.slide.active .bar-row:nth-child(3) .bar-fill { transition-delay: 300ms; }
+.slide.active .bar-row:nth-child(4) .bar-fill { transition-delay: 450ms; }
+.bar-row .bar-val { font-family: "JetBrains Mono", monospace; font-size: 1.2vw; color: var(--ink, #0e1114); }
+.bars .bars-source { font-family: "JetBrains Mono", monospace; font-size: .9vw; color: var(--muted, #8a8478); }

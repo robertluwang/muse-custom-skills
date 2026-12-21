@@ -10,21 +10,21 @@
 | advertising-campaigns | 其他 | 🟢 | 10931 B | 策划和投放广告活动，分析投放效果 |
 | business-brief | 其他 | 🟢 | 4503 B | - One exact-reference business: (`business:<id>`, `facebook: |
 | business-finance | 其他 | 🟢 | 5062 B | 处理企业财务、账目与经营数据分析 |
-| custom-connector-setup | 编程开发 | 🟢 | 9484 B | 给没有现成连接器的服务接 API，安全存凭据 |
+| custom-connector-setup | 编程开发 | 🟢 | 9590 B | 给没有现成连接器的服务接 API，安全存凭据 |
 | customer-outreach | 办公效率 | 🟢 | 5719 B | 联系客户、做客户触达与跟进 |
 | device-data | 办公效率 | 🟢 | 9380 B | 读取手机同步的联系人与日历缓存 |
-| documents | 办公效率 | 🟢 | 5257 B | 读写修订文档、PDF、表格和演示稿 |
-| email-management | 办公效率 | 🟢 | 7394 B | 查邮件、整理收件箱、起草和发送邮件 |
+| documents | 办公效率 | 🟢 | 5705 B | 读写修订文档、PDF、表格和演示稿 |
+| email-management | 办公效率 | 🟢 | 8017 B | 查邮件、整理收件箱、起草和发送邮件 |
 | event-tickets | 信息搜索 | 🟢 | 4005 B | 找活动门票、比价选座和购票 |
 | experience-booking | 信息搜索 | 🟢 | 3543 B | - Establish the place and what the user wants to do there. W |
 | file-hosting | 其他 | 🟢 | 5572 B | 把文件放到能分享打开的位置并给链接 |
 | financial-planning | 其他 | 🟢 | 5992 B | 做预算、评估购买力、规划还债 |
 | fitness-tracking | 生活服务 | 🟢 | 4502 B | 看运动、睡眠、恢复和身体数据趋势 |
 | flight-booking | 生活服务 | 🟢 | 9666 B | 查机票比价并订票 |
-| flight-tracking | 编程开发 | 🟢 | 16086 B | 查航班实时状态、延误和登机口变化 |
+| flight-tracking | 编程开发 | 🟢 | 16693 B | 查航班实时状态、延误和登机口变化 |
 | food-ordering | 生活服务 | 🟢 | 4458 B | 点外卖或自取餐食 |
 | forget | 其他 | 🟢 | 7265 B | 按要求忘掉保存的个人信息并清理副本 |
-| form-design | 其他 | 🟢 | 4437 B | 设计表单问题与填写体验 |
+| form-design | 其他 | 🟢 | 4495 B | 设计表单问题与填写体验 |
 | generate_podcast | 视频制作 | 🟢 | 15353 B | 调研写稿并制作播客音频节目 |
 | goals | 其他 | 🟢 | 4098 B | 帮用户定目标并推进达成 |
 | groceries | 生活服务 | 🟢 | 9324 B | 列购物清单、买菜和日用品 |
@@ -34,11 +34,11 @@
 | hotel-booking | 生活服务 | 🟡 | 20513 B | 比酒店价格位置房型并预订 |
 | image-search | 图片设计 | 🟢 | 5898 B | 按文字搜公开图片和来源页 |
 | knowledge-organization | 办公效率 | 🟢 | 4361 B | 整理笔记、笔记本和文档库 |
-| live-page-checks | 其他 | 🟢 | 4147 B | 查商品当前价格、库存和在售状态 |
+| live-page-checks | 其他 | 🟢 | 4500 B | 查商品当前价格、库存和在售状态 |
 | marketplaces | 其他 | 🟢 | 6484 B | 在二手平台买卖估价 |
 | media-library | 图片设计 | 🟢 | 6018 B | 搜用户的照片库和设备相册 |
 | meeting-follow-up | 办公效率 | 🟢 | 4701 B | 把会议记录变成结论和待办 |
-| messaging | 其他 | 🟢 | 6920 B | 用用户账号给别人发消息并跟进对话 |
+| messaging | 其他 | 🟢 | 7227 B | 用用户账号给别人发消息并跟进对话 |
 | mortgage-comparison | 其他 | 🟢 | 4886 B | 比较房贷方案和月供成本 |
 | muse-early-access | 其他 | 🟢 | 2936 B | 申请和查询 Muse 内测资格 |
 | muse-feedback | 其他 | 🟢 | 10745 B | 给 Muse 团队提交反馈和功能请求 |
@@ -46,16 +46,16 @@
 | music-discovery | 编程开发 | 🟢 | 4075 B | 找歌、推荐音乐、建歌单播放 |
 | place-discovery | 生活服务 | 🟢 | 7710 B | 找餐厅咖啡店景点等地点并比对 |
 | proactive-work | 自动化 | 🟢 | 2053 B | 后台主动工作的方法与边界 |
-| remember-products | 信息搜索 | 🟢 | 7377 B | 收藏商品并按清单再次展示 |
+| remember-products | 信息搜索 | 🟢 | 7751 B | 收藏商品并按清单再次展示 |
 | restaurant-reservations | 信息搜索 | 🟢 | 3529 B | 找有空位的餐厅并订座 |
 | scheduling | 办公效率 | 🟢 | 6073 B | 跨人跨时区找时间、发邀请约会 |
 | self-awareness | 其他 | 🟢 | 1989 B | 回答关于 Muse 自身能力的问题 |
 | share-ideas | AI 创作 | 🟢 | 4699 B | 把可复用的想法发布成 Muse Idea |
-| shopping | 生活服务 | 🟡 | 76965 B | 找商品比价、看评价并下单 |
+| shopping | 生活服务 | 🟡 | 77028 B | 找商品比价、看评价并下单 |
 | smb-product-shots | 图片设计 | 🟢 | 1939 B | 把商品照片修成能卖的样子 |
 | social-content-performance | 社交媒体 | 🟢 | 9891 B | 分析社媒内容表现、给选题建议 |
 | social-publishing | 社交媒体 | 🟢 | 12738 B | 在社交平台发帖排期与运营 |
-| spoken-audio | 其他 | 🟢 | 5126 B | 发语音消息、朗读文本成音频 |
+| spoken-audio | 其他 | 🟢 | 5118 B | 发语音消息、朗读文本成音频 |
 | store-operations | 其他 | 🟢 | 4262 B | 运营网店商品订单与客户 |
 | subscription-status | 其他 | 🟢 | 1522 B | 查 Muse 订阅计划、用量和重置时间 |
 | task-management | 其他 | 🟢 | 4599 B | 管理用户的待办任务清单 |
@@ -64,7 +64,7 @@
 | trip-planning | 生活服务 | 🟢 | 9763 B | 规划完整行程，协调交通住宿活动 |
 | trip-transport | 生活服务 | 🟢 | 13390 B | 租车火车渡轮等旅行交通安排 |
 | wearables-comms | 其他 | 🟢 | 17300 B | 通过可穿戴设备打电话发消息 |
-| wide-research | 信息搜索 | 🟢 | 2837 B | 多路并行的大范围调研工作流 |
+| wide-research | 信息搜索 | 🟢 | 3053 B | 多路并行的大范围调研工作流 |
 | workout-planning | AI 创作 | 🟢 | 4214 B | 按目标和身体情况制定训练计划 |
 | blender-asset-qa | 其他 | 🟢 | 5140 B | Inspect a Blender mesh for z-fighting, floating parts, flipp |
 | blender-core | 其他 | 🟢 | 10168 B | Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. I |
@@ -77,7 +77,7 @@
 | blender-rendering | 其他 | 🟢 | 6132 B | Render stills, animation frames or previews in Blender Cycle |
 | blender-sculpting | 其他 | 🟢 | 3991 B | Sculpt organic forms and creatures in Blender. Use for multi |
 | local-agent-reach | 编程开发 | 🟢 | 12395 B | Upstream: https://github.com/Panniantong/Agent-Reach (v1.5.0 |
-| local-explain-video | 视频制作 | 🟢 | 17179 B | Turns a concept into a finished narrated video. No digital h |
+| local-explain-video | 视频制作 | 🟢 | 18161 B | Turns a concept into a finished narrated video. No digital h |
 | local-freetoken-bots | 其他 | 🟢 | 8004 B | Pi is the execution layer; Muse, Grokbot and Dot may invoke  |
 | local-handwriting-stand-up | 视频制作 | 🟢 | 9742 B | Input: a phone screen recording of someone writing a word (t |
 | local-human-writing | AI 创作 | 🟢 | 4209 B | Use `muse.connector_search` to find the current connector do |
@@ -86,7 +86,7 @@
 | hyperframes-registry | 视频制作 | 🟢 | 6611 B | About 450 ready-made HyperFrames blocks and components insta |
 | local-maiyulao-cad | 其他 | 🟢 | 4925 B | Directly render, inspect, query, measure, audit, diff and an |
 | motion-prompt | 视频制作 | 🟢 | 17378 B | Motion Prompt (showheyohtaki.github.io/motion-prompt) is a n |
-| local-muse-blog-pipeline | AI 创作 | 🟢 | 7385 B | - Pull the target clone before writing because vault backup  |
+| local-muse-blog-pipeline | AI 创作 | 🟢 | 8103 B | - Pull the target clone before writing because vault backup  |
 | muse-skill-manager | 技能管理 | 🟢 | 7093 B | 技能管理中心：盘点已装技能、健康体检、生成管理面板 |
 | muse-video-prompt-skill | 视频制作 | 🟢 | 3252 B | Muse 内置视频生成的提示词实战工作流 |
 | muse-xkit | 信息搜索 | 🟢 | 14977 B | 免登录免 Key 读搜 X：帖子、评论、时间线 |
