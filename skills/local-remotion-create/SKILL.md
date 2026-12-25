@@ -1,0 +1,95 @@
+---
+name: remotion-create
+description: Create a new Remotion video
+version: 4.0.551
+---
+
+These are instructions for making a new Remotion project and composition.  
+If this is not the next task, see Remotion Best Practices (`remotion-best-practices` skill)
+
+## Scaffold a project
+
+If a project already exists, skip this. Only scaffold when the user asks to create a project or video. Explain where the new files will go, that dependencies will be installed and that a Git repository may be initialized. If the user has not requested a new project, ask before creating one.
+Ensure Node.js and Git is installed, and the current folder is appropriate for starting a new project.
+`create-video` also installs the dependencies. If it logs an error while installing them, run `npm i` in the project.
+
+Inspect the current folder, including hidden files, before choosing where to scaffold.
+
+### Empty folder
+
+If the folder is empty, create the project there. The commands below skip agent skill installation. Do not add the `--skills` flag.
+
+```bash
+npx create-video@latest --yes --blank --no-tailwind .
+```
+
+### Non-empty folder
+
+If the current folder contains any files, including hidden files, leave them in place and scaffold into a new subfolder.
+Replace `my-video` with a suitable project name.
+
+```bash
+npx create-video@latest --yes --blank --no-tailwind my-video
+cd my-video
+```
+
+## Open the preview before building the video
+
+As soon as the project can run, open Remotion Studio (`remotion-studio` skill) in the browser before writing or changing the composition. For a new project, do this immediately after scaffolding and installing dependencies. For an existing project, do it before editing the video. Keep Studio running while you work so the user can see changes as they appear and steer the result.
+
+## Designing a video
+
+Keep the scaffold and add React Markup.
+Follow Remotion React Markup Best Practices (`remotion-markup` skill) and [Video Layout Rules](video-layout.md) for video-first layout and text sizing guidance.
+
+Before writing the root that registers `<Composition>` or `<Still>` elements,
+follow Compositions and stills (`compositions.md` in the `remotion-markup` skill).
+
+## Is this a timeline of clips?
+
+If the video arranges multiple video or audio clips on a timeline, follow
+Video editing (`video-editing.md` in the `remotion-markup` skill) before writing the
+timeline. Give every clip that should be edited independently its own authored
+JSX node.
+
+## Is this a multi-scene video?
+
+If this is a video with multiple subsequent scenes, follow guidance at Multi-scene videos (`multi-scene-video.md` in the `remotion-markup` skill).
+
+## Interactivity Best Practices
+
+Make new markup editable in Studio by default by following Remotion Interactivity Best Practices (`remotion-interactivity` skill).
+
+## TailwindCSS
+
+If Tailwind is requested, see [tailwind.md](tailwind.md) for using TailwindCSS in Remotion.
+
+## Follow-up
+
+The video creation process has finished.
+For follow-up prompts, use Remotion Best Practices (`remotion-best-practices` skill)
+
+## Local rules (Muse install, 2026-12-25)
+
+These rules override upstream instructions where they conflict.
+
+- Installed pinned from remotion-dev/skills @ 2d81424 (skill version
+  4.0.551) as `~/workspace/custom-skills/local-remotion-*/`; upstream
+  slash names (e.g. `/remotion-create`) map to the `local-` folders.
+  Upgrade = diff against the new commit + re-audit; never blind-pull,
+  and never run `npx skills add` / `gh skill install` to update in place.
+- No floating installs: do not use `create-video@latest` or other
+  `@latest`/`npx` scaffolding as written upstream. Pin exact Remotion
+  package versions in any project, and ask Robert before adding
+  dependencies or creating a project.
+- Never buy a Remotion license, start a Stripe checkout, sign in,
+  create a license project, or invite team members without Robert's
+  explicit approval in that conversation. Remotion is free for
+  individuals and organizations with up to 3 people, which covers
+  Robert's use; the license skill is reference-only unless he asks.
+- No telemetry opt-ins. If a render asks for a license key / telemetry
+  choice, use the free-license path and tell Robert what was sent.
+- Render only when Robert explicitly asks for the output file.
+- HyperFrames + ffmpeg remain Robert's existing video pipeline.
+  Remotion is an additional option for React/frame-accurate work;
+  do not switch existing projects to it unasked.

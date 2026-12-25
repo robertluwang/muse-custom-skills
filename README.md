@@ -7,7 +7,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 
 ## Layout
 
-- `skills/` — the 29 custom skills, one folder each, as installed
+- `skills/` — the 43 custom skills, one folder each, as installed
 - `dashboard/` — skill inventory (`inventory.json` + `inventory.md`) that
   feeds the Muse skill management panel space
 - `scripts/refresh-inventory.sh` — regenerate the dashboard inventory
@@ -45,6 +45,20 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 | local-hyperframes-cli | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
 | local-hyperframes-registry | github.com/heygen-com/hyperframes @ cf5707f (Apache-2.0, subset 3/10) | 2026-12-19 |
 | local-maiyulao-cad | github.com/daugf2527/maiyulao-cad @ 6a10cc4 (v11.6.0, MIT) | 2026-12-19 |
+| local-remotion-best-practices | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-captions | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-create | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-docs | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-elements | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-interactivity | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-license | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-maps | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-markup | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-multimedia | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-render | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-saas | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-studio | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-remotion-upgrade | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
 
 Third-party skills keep their upstream `LICENSE` files in their folders.
 Skills with an `UPSTREAM.md` are pinned to the audited commit recorded
@@ -103,6 +117,21 @@ Local adaptations worth knowing:
   exec. Provenance gap, recorded in UPSTREAM.md: the binary's
   build_id (`nogit-d68df442`) ties it to the audited commit by
   version + published checksums, not byte-for-byte.
+- The 14 `local-remotion-*` skills are the complete official
+  remotion-dev/skills set @ 2d81424 (v4.0.551), installed 2026-12-25
+  after reviewing a Remotion-vs-HyperFrames comparison video
+  (HyperFrames was already installed; see above). The skills repo
+  carries no LICENSE file; Remotion's own terms apply (free for
+  individuals and organizations up to 3 people). Local rules in each
+  SKILL.md fence the upstream license-purchase/Stripe/sign-in funnel
+  in `local-remotion-license` (reference only, never buy or sign in
+  without explicit approval), floating `@latest`/`npx` installs (pin
+  exact package versions, ask before adding dependencies), and
+  telemetry opt-ins; render only on explicit request. No Remotion
+  npm packages or project are in this repo — skills only.
+  `local-remotion-docs` contains Remotion's upstream-published
+  Algolia search-only API key for its public documentation search;
+  it is a public client key, not a credential.
 - `local-explain-video` carries local amendments (2026-12-19, first two
   blog→video→YouTube runs): preflight permission manifest, VM toolchain
   setup, PNG-overlay captions by default in `compose.sh`, stage timing,
@@ -114,8 +143,8 @@ Local adaptations worth knowing:
 ## Dashboard
 
 The management panel is a Muse space (slug `ji-neng-guan-li-mian-ban`)
-seeded from `dashboard/inventory.json`: 88 skills at the 2026-12-19
-maiyulao-cad sync (59 built-in + 29 custom), health 86 green / 2 yellow
+seeded from `dashboard/inventory.json`: 102 skills at the 2026-12-25
+Remotion sync (59 built-in + 43 custom), health 100 green / 2 yellow
 (first inventory was 72 skills, 70 green / 2 yellow). The panel supports
 search, category/source/health filters, stars and notes that persist
 across inventory refreshes. It is read-only toward skill files and has

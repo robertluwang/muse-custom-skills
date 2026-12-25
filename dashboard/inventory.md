@@ -1,8 +1,8 @@
 # Muse 技能盘点报告
 
-- 技能总数：88
-- 健康分布：{'green': 86, 'yellow': 2}
-- 分类分布：{'其他': 36, '编程开发': 6, '办公效率': 7, '信息搜索': 9, '生活服务': 11, '视频制作': 8, '图片设计': 3, '自动化': 1, 'AI 创作': 4, '社交媒体': 2, '技能管理': 1}
+- 技能总数：102
+- 健康分布：{'green': 100, 'yellow': 2}
+- 分类分布：{'其他': 44, '编程开发': 6, '办公效率': 7, '信息搜索': 10, '生活服务': 11, '视频制作': 12, '图片设计': 3, '自动化': 1, 'AI 创作': 5, '社交媒体': 2, '技能管理': 1}
 - 使用频率：无调用记录来源，标未知，未编造
 
 | 技能 | 分类 | 健康 | 说明文件 | 一句话介绍 |
@@ -16,11 +16,11 @@
 | documents | 办公效率 | 🟢 | 5705 B | 读写修订文档、PDF、表格和演示稿 |
 | email-management | 办公效率 | 🟢 | 8017 B | 查邮件、整理收件箱、起草和发送邮件 |
 | event-tickets | 信息搜索 | 🟢 | 4005 B | 找活动门票、比价选座和购票 |
-| experience-booking | 信息搜索 | 🟢 | 3543 B | - Establish the place and what the user wants to do there. W |
+| experience-booking | 信息搜索 | 🟢 | 3671 B | - Establish the place and what the user wants to do there. W |
 | file-hosting | 其他 | 🟢 | 5572 B | 把文件放到能分享打开的位置并给链接 |
-| financial-planning | 其他 | 🟢 | 5992 B | 做预算、评估购买力、规划还债 |
+| financial-planning | 其他 | 🟢 | 6169 B | 做预算、评估购买力、规划还债 |
 | fitness-tracking | 生活服务 | 🟢 | 4502 B | 看运动、睡眠、恢复和身体数据趋势 |
-| flight-booking | 生活服务 | 🟢 | 9666 B | 查机票比价并订票 |
+| flight-booking | 生活服务 | 🟢 | 10163 B | 查机票比价并订票 |
 | flight-tracking | 编程开发 | 🟢 | 16693 B | 查航班实时状态、延误和登机口变化 |
 | food-ordering | 生活服务 | 🟢 | 4458 B | 点外卖或自取餐食 |
 | forget | 其他 | 🟢 | 7265 B | 按要求忘掉保存的个人信息并清理副本 |
@@ -51,7 +51,7 @@
 | scheduling | 办公效率 | 🟢 | 6073 B | 跨人跨时区找时间、发邀请约会 |
 | self-awareness | 其他 | 🟢 | 1989 B | 回答关于 Muse 自身能力的问题 |
 | share-ideas | AI 创作 | 🟢 | 4699 B | 把可复用的想法发布成 Muse Idea |
-| shopping | 生活服务 | 🟡 | 77028 B | 找商品比价、看评价并下单 |
+| shopping | 生活服务 | 🟡 | 77150 B | 找商品比价、看评价并下单 |
 | smb-product-shots | 图片设计 | 🟢 | 1939 B | 把商品照片修成能卖的样子 |
 | social-content-performance | 社交媒体 | 🟢 | 9891 B | 分析社媒内容表现、给选题建议 |
 | social-publishing | 社交媒体 | 🟢 | 12738 B | 在社交平台发帖排期与运营 |
@@ -65,7 +65,7 @@
 | trip-transport | 生活服务 | 🟢 | 13390 B | 租车火车渡轮等旅行交通安排 |
 | wearables-comms | 其他 | 🟢 | 17300 B | 通过可穿戴设备打电话发消息 |
 | wide-research | 信息搜索 | 🟢 | 3053 B | 多路并行的大范围调研工作流 |
-| workout-planning | AI 创作 | 🟢 | 4214 B | 按目标和身体情况制定训练计划 |
+| workout-planning | AI 创作 | 🟢 | 4482 B | 按目标和身体情况制定训练计划 |
 | blender-asset-qa | 其他 | 🟢 | 5140 B | Inspect a Blender mesh for z-fighting, floating parts, flipp |
 | blender-core | 其他 | 🟢 | 10168 B | Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. I |
 | blender-export-pipelines | 生活服务 | 🟢 | 5410 B | Export assets to Unity, Unreal, Roblox, Godot or the web in  |
@@ -86,19 +86,33 @@
 | hyperframes-registry | 视频制作 | 🟢 | 6611 B | About 450 ready-made HyperFrames blocks and components insta |
 | local-maiyulao-cad | 其他 | 🟢 | 4925 B | Directly render, inspect, query, measure, audit, diff and an |
 | motion-prompt | 视频制作 | 🟢 | 17378 B | Motion Prompt (showheyohtaki.github.io/motion-prompt) is a n |
-| local-muse-blog-pipeline | AI 创作 | 🟢 | 8103 B | - Pull the target clone before writing because vault backup  |
+| local-muse-blog-pipeline | AI 创作 | 🟢 | 15163 B | - Pull the target clone before writing with `git fetch origi |
 | muse-skill-manager | 技能管理 | 🟢 | 7093 B | 技能管理中心：盘点已装技能、健康体检、生成管理面板 |
 | muse-video-prompt-skill | 视频制作 | 🟢 | 3252 B | Muse 内置视频生成的提示词实战工作流 |
 | muse-xkit | 信息搜索 | 🟢 | 14977 B | 免登录免 Key 读搜 X：帖子、评论、时间线 |
 | local-personal-blog-visual | 信息搜索 | 🟢 | 2713 B | Use `muse.connector_search` to find the current connector do |
-| local-tech-blog-visual | 信息搜索 | 🟢 | 3564 B | Use `muse.connector_search` to find the current connector do |
+| remotion-best-practices | 其他 | 🟢 | 6576 B | Remotion 官方技能总入口：按任务路由到各子技能 |
+| remotion-captions | 其他 | 🟢 | 2557 B | Remotion 字幕与转录：导入 SRT、生成 captions |
+| remotion-create | 视频制作 | 🟢 | 4482 B | 新建 Remotion 项目或 composition |
+| remotion-docs | 信息搜索 | 🟢 | 2917 B | 查 Remotion 官方文档与 API |
+| remotion-elements | 其他 | 🟢 | 6515 B | 查找并使用 Remotion Elements 可复用组件 |
+| remotion-interactivity | 其他 | 🟢 | 16439 B | 让 Remotion 代码在 Studio 里可选中编辑 |
+| remotion-license | 其他 | 🟢 | 7132 B | Remotion 授权说明（本地规则：只读参考，不购买） |
+| remotion-maps | 视频制作 | 🟢 | 2425 B | Remotion 地图动画：路线、标记、地理讲解 |
+| remotion-markup | AI 创作 | 🟢 | 15379 B | Remotion React 标记最佳实践：动画、排版、媒体、时序 |
+| remotion-multimedia | 其他 | 🟢 | 2031 B | 浏览器端多媒体处理：音视频元数据等 |
+| remotion-render | 视频制作 | 🟢 | 4373 B | 渲染 Remotion 视频或静帧、导出时间线 |
+| remotion-saas | 其他 | 🟢 | 2463 B | Remotion SaaS/自动化应用架构指导 |
+| remotion-studio | 视频制作 | 🟢 | 3081 B | 启动 Remotion Studio 预览与时间线标记 |
+| remotion-upgrade | 其他 | 🟢 | 3297 B | 升级 Remotion 及相关依赖 |
+| local-tech-blog-visual | 信息搜索 | 🟢 | 5712 B | - Use `muse.connector_search` to find other connectors and ` |
 | local-threejs-turntable | 视频制作 | 🟢 | 6686 B | Fast headless 3D turntables, 3D title scenes, and diagram-st |
 | local-wechat-publish-template | 其他 | 🟢 | 6323 B | 把 Markdown 草稿转成可直接粘贴进微信公众号编辑器的 HTML，使用统一的"个人技术风"视觉系统（主橙 #FF5 |
 | recovered-skill-notes | 其他 | 🟢 | 578 B | 保存早期本地学习笔记的恢复文件 |
 
 ## 功能重叠候选（人工确认，不自动判重复）
 
-- 视频生成/提示词：local-explain-video, local-handwriting-stand-up, hyperframes, motion-prompt, muse-video-prompt-skill, local-threejs-turntable
+- 视频生成/提示词：local-concat, local-explain-video, local-handwriting-stand-up, hyperframes, motion-prompt, muse-video-prompt-skill, remotion-create, remotion-maps, remotion-render, remotion-studio, local-threejs-turntable
 - 图片提示词：local-handwriting-stand-up, motion-prompt
 
 ## 自定义技能调用示例（一键复制）
@@ -114,8 +128,10 @@
 - blender-rendering：`用 $blender-rendering 帮我处理一下`
 - blender-sculpting：`用 $blender-sculpting 帮我处理一下`
 - local-agent-reach：`用 $local-agent-reach 帮我处理一下`
+- local-concat：`用 $local-concat 帮我处理一下`
 - local-explain-video：`用 $local-explain-video 帮我处理一下`
 - local-freetoken-bots：`用 $local-freetoken-bots 帮我处理一下`
+- local-github-upstream-pr：`用 $local-github-upstream-pr 帮我处理一下`
 - local-handwriting-stand-up：`用 $local-handwriting-stand-up 帮我处理一下`
 - local-human-writing：`用 $local-human-writing 帮我处理一下`
 - hyperframes：`用 $hyperframes 帮我处理一下`
@@ -128,6 +144,20 @@
 - muse-video-prompt-skill：`用 $muse-video-prompt-skill 帮我处理一下`
 - muse-xkit：`用 $muse-xkit 帮我处理一下`
 - local-personal-blog-visual：`用 $local-personal-blog-visual 帮我处理一下`
+- remotion-best-practices：`用 $remotion-best-practices 帮我处理一下`
+- remotion-captions：`用 $remotion-captions 帮我处理一下`
+- remotion-create：`用 $remotion-create 帮我处理一下`
+- remotion-docs：`用 $remotion-docs 帮我处理一下`
+- remotion-elements：`用 $remotion-elements 帮我处理一下`
+- remotion-interactivity：`用 $remotion-interactivity 帮我处理一下`
+- remotion-license：`用 $remotion-license 帮我处理一下`
+- remotion-maps：`用 $remotion-maps 帮我处理一下`
+- remotion-markup：`用 $remotion-markup 帮我处理一下`
+- remotion-multimedia：`用 $remotion-multimedia 帮我处理一下`
+- remotion-render：`用 $remotion-render 帮我处理一下`
+- remotion-saas：`用 $remotion-saas 帮我处理一下`
+- remotion-studio：`用 $remotion-studio 帮我处理一下`
+- remotion-upgrade：`用 $remotion-upgrade 帮我处理一下`
 - local-tech-blog-visual：`用 $local-tech-blog-visual 帮我处理一下`
 - local-threejs-turntable：`用 $local-threejs-turntable 帮我处理一下`
 - local-wechat-publish-template：`用 $local-wechat-publish-template 帮我处理一下`
