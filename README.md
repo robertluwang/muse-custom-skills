@@ -7,7 +7,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 
 ## Layout
 
-- `skills/` — the 43 custom skills, one folder each, as installed
+- `skills/` — the 44 custom skills, one folder each, as installed
 - `dashboard/` — skill inventory (`inventory.json` + `inventory.md`) that
   feeds the Muse skill management panel space
 - `scripts/refresh-inventory.sh` — regenerate the dashboard inventory
@@ -59,6 +59,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 | local-remotion-saas | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
 | local-remotion-studio | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
 | local-remotion-upgrade | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
+| local-huashu-art-motion | github.com/alchaincyf/huashu-art-motion @ c781d1a (v1.3.2, MIT) | 2026-12-25 |
 
 Third-party skills keep their upstream `LICENSE` files in their folders.
 Skills with an `UPSTREAM.md` are pinned to the audited commit recorded
@@ -132,6 +133,20 @@ Local adaptations worth knowing:
   `local-remotion-docs` contains Remotion's upstream-published
   Algolia search-only API key for its public documentation search;
   it is a public client key, not a credential.
+- `local-huashu-art-motion` is the art-direction layer for artistic
+  presentation design (36 implemented styles, 9 explainer grammars,
+  layout/typography/motion rules) @ c781d1a (v1.3.2, MIT), installed
+  2026-12-25. The installed VM copy is complete (522 files, ~74 MB);
+  this repo copy is text/code only (385 files, ~4.7 MB) — the binary
+  bulk (45 WOFF fonts, 61 PNG, 22 JPG, 9 GIF, ~71 MB) is excluded
+  and restorable from the pinned commit, as documented in its
+  UPSTREAM.md. Local rules in SKILL.md fence floating
+  `uv run --with playwright` installs (pin exact, ask before deps),
+  the upstream 30-day version-check/`git pull` nudge (disabled),
+  optional ByteDance voice-clone and AI image generation (off by
+  default), and network fetches (explicit steps only, localize
+  fonts/assets). explain-video stays the outer workflow;
+  HyperFrames/Remotion remain the renderers.
 - `local-explain-video` carries local amendments (2026-12-19, first two
   blog→video→YouTube runs): preflight permission manifest, VM toolchain
   setup, PNG-overlay captions by default in `compose.sh`, stage timing,
@@ -143,8 +158,8 @@ Local adaptations worth knowing:
 ## Dashboard
 
 The management panel is a Muse space (slug `ji-neng-guan-li-mian-ban`)
-seeded from `dashboard/inventory.json`: 102 skills at the 2026-12-25
-Remotion sync (59 built-in + 43 custom), health 100 green / 2 yellow
+seeded from `dashboard/inventory.json`: 103 skills at the 2026-12-25
+huashu-art-motion sync (59 built-in + 44 custom), health 100 green / 3 yellow
 (first inventory was 72 skills, 70 green / 2 yellow). The panel supports
 search, category/source/health filters, stars and notes that persist
 across inventory refreshes. It is read-only toward skill files and has

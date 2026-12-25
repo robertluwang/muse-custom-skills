@@ -1,8 +1,8 @@
 # Muse 技能盘点报告
 
-- 技能总数：102
-- 健康分布：{'green': 100, 'yellow': 2}
-- 分类分布：{'其他': 44, '编程开发': 6, '办公效率': 7, '信息搜索': 10, '生活服务': 11, '视频制作': 12, '图片设计': 3, '自动化': 1, 'AI 创作': 5, '社交媒体': 2, '技能管理': 1}
+- 技能总数：103
+- 健康分布：{'green': 100, 'yellow': 3}
+- 分类分布：{'其他': 44, '编程开发': 6, '办公效率': 7, '信息搜索': 10, '生活服务': 11, '视频制作': 13, '图片设计': 3, '自动化': 1, 'AI 创作': 5, '社交媒体': 2, '技能管理': 1}
 - 使用频率：无调用记录来源，标未知，未编造
 
 | 技能 | 分类 | 健康 | 说明文件 | 一句话介绍 |
@@ -80,6 +80,7 @@
 | local-explain-video | 视频制作 | 🟢 | 18161 B | Turns a concept into a finished narrated video. No digital h |
 | local-freetoken-bots | 其他 | 🟢 | 8004 B | Pi is the execution layer; Muse, Grokbot and Dot may invoke  |
 | local-handwriting-stand-up | 视频制作 | 🟢 | 9742 B | Input: a phone screen recording of someone writing a word (t |
+| huashu-art-motion | 视频制作 | 🟡 | 26754 B | 艺术动画与艺术呈现设计：36种风格、9种解说语法、版式/字体/动效导演规则 |
 | local-human-writing | AI 创作 | 🟢 | 4209 B | Use `muse.connector_search` to find the current connector do |
 | hyperframes | 视频制作 | 🟢 | 10448 B | Read first to make, edit, animate or render any video with H |
 | hyperframes-cli | 其他 | 🟢 | 10089 B | HyperFrames CLI - scaffold, check frames, edit timelines, pr |
@@ -112,7 +113,7 @@
 
 ## 功能重叠候选（人工确认，不自动判重复）
 
-- 视频生成/提示词：local-concat, local-explain-video, local-handwriting-stand-up, hyperframes, motion-prompt, muse-video-prompt-skill, remotion-create, remotion-maps, remotion-render, remotion-studio, local-threejs-turntable
+- 视频生成/提示词：local-explain-video, local-handwriting-stand-up, huashu-art-motion, hyperframes, motion-prompt, muse-video-prompt-skill, remotion-create, remotion-maps, remotion-render, remotion-studio, local-threejs-turntable
 - 图片提示词：local-handwriting-stand-up, motion-prompt
 
 ## 自定义技能调用示例（一键复制）
@@ -128,11 +129,10 @@
 - blender-rendering：`用 $blender-rendering 帮我处理一下`
 - blender-sculpting：`用 $blender-sculpting 帮我处理一下`
 - local-agent-reach：`用 $local-agent-reach 帮我处理一下`
-- local-concat：`用 $local-concat 帮我处理一下`
 - local-explain-video：`用 $local-explain-video 帮我处理一下`
 - local-freetoken-bots：`用 $local-freetoken-bots 帮我处理一下`
-- local-github-upstream-pr：`用 $local-github-upstream-pr 帮我处理一下`
 - local-handwriting-stand-up：`用 $local-handwriting-stand-up 帮我处理一下`
+- huashu-art-motion：`用 $huashu-art-motion 帮我处理一下`
 - local-human-writing：`用 $local-human-writing 帮我处理一下`
 - hyperframes：`用 $hyperframes 帮我处理一下`
 - hyperframes-cli：`用 $hyperframes-cli 帮我处理一下`

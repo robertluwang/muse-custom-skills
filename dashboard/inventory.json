@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 102,
+    "total": 103,
     "by_category": {
       "其他": 44,
       "编程开发": 6,
       "办公效率": 7,
       "信息搜索": 10,
       "生活服务": 11,
-      "视频制作": 12,
+      "视频制作": 13,
       "图片设计": 3,
       "自动化": 1,
       "AI 创作": 5,
@@ -16,14 +16,14 @@
     },
     "by_health": {
       "green": 100,
-      "yellow": 2
+      "yellow": 3
     },
     "scanned_dirs": [
       "/opt/muse/skills",
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-25T13:23:36.400827+00:00",
+    "generated_at": "2026-12-25T16:50:00.955274+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -31,6 +31,7 @@
         "skills": [
           "local-explain-video",
           "local-handwriting-stand-up",
+          "huashu-art-motion",
           "hyperframes",
           "motion-prompt",
           "muse-video-prompt-skill",
@@ -61,7 +62,7 @@
         "MEMORY.md"
       ]
     },
-    "custom_total": 43,
+    "custom_total": 44,
     "system_total": 59
   },
   "skills": [
@@ -1893,6 +1894,33 @@
       "use_count": "unknown",
       "health": "green",
       "health_reasons": []
+    },
+    {
+      "name": "huashu-art-motion",
+      "folder": "local-huashu-art-motion",
+      "path": "/home/hatch/workspace/custom-skills/local-huashu-art-motion",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "艺术与视频动画：拆解复刻动画；36种既有实做风格＋16种可迁移研究配方；9种解说动画语法，8种可按口播参数渲片段；含口播整片参考代码及框景检查；人用AI生帧；可选已有录音、系统声音与语音复刻，按需配置。",
+      "category": "视频制作",
+      "skill_md_bytes": 26754,
+      "skill_md_modified": "2026-12-25T16:36:29.471546+00:00",
+      "has_scripts": true,
+      "has_references": true,
+      "has_templates": false,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "艺术与视频动画：拆解复刻动画；36种既有实做风格＋16种可迁移研究配方；9种解说动画语法，8种可按口播参数渲片段；含口播整片参考代码及框景检查；人用AI生帧；可",
+      "intro_zh": "艺术动画与艺术呈现设计：36种风格、9种解说语法、版式/字体/动效导演规则",
+      "source_url": "https://github.com/alchaincyf/huashu-art-motion",
+      "call_example": "用 $huashu-art-motion 帮我处理一下",
+      "context_size_hint_bytes": 26754,
+      "frontmatter_ok": true,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "yellow",
+      "health_reasons": [
+        "说明文件较大（26754 字节），注意上下文开销（文件大小不等于实际 Token 消耗）"
+      ]
     },
     {
       "name": "local-human-writing",
