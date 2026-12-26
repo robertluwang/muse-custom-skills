@@ -1,8 +1,8 @@
 # Muse 技能盘点报告
 
-- 技能总数：103
-- 健康分布：{'green': 100, 'yellow': 3}
-- 分类分布：{'其他': 44, '编程开发': 6, '办公效率': 7, '信息搜索': 10, '生活服务': 11, '视频制作': 13, '图片设计': 3, '自动化': 1, 'AI 创作': 5, '社交媒体': 2, '技能管理': 1}
+- 技能总数：104
+- 健康分布：{'green': 101, 'yellow': 3}
+- 分类分布：{'其他': 44, '编程开发': 6, '办公效率': 7, '信息搜索': 10, '生活服务': 11, '视频制作': 14, '图片设计': 3, '自动化': 1, 'AI 创作': 5, '社交媒体': 2, '技能管理': 1}
 - 使用频率：无调用记录来源，标未知，未编造
 
 | 技能 | 分类 | 健康 | 说明文件 | 一句话介绍 |
@@ -109,11 +109,12 @@
 | local-tech-blog-visual | 信息搜索 | 🟢 | 5712 B | - Use `muse.connector_search` to find other connectors and ` |
 | local-threejs-turntable | 视频制作 | 🟢 | 6686 B | Fast headless 3D turntables, 3D title scenes, and diagram-st |
 | local-wechat-publish-template | 其他 | 🟢 | 6323 B | 把 Markdown 草稿转成可直接粘贴进微信公众号编辑器的 HTML，使用统一的"个人技术风"视觉系统（主橙 #FF5 |
+| local-video-series | 视频制作 | 🟢 | 8530 B | 视频系列制作：路线图、每集脚本/分镜/事实包/元数据、逐段 TTS、hold-frame 渲染、字幕、审片门、YouTube 发布清单与纠错重传 |
 | recovered-skill-notes | 其他 | 🟢 | 578 B | 保存早期本地学习笔记的恢复文件 |
 
 ## 功能重叠候选（人工确认，不自动判重复）
 
-- 视频生成/提示词：local-explain-video, local-handwriting-stand-up, huashu-art-motion, hyperframes, motion-prompt, muse-video-prompt-skill, remotion-create, remotion-maps, remotion-render, remotion-studio, local-threejs-turntable
+- 视频生成/提示词：local-explain-video, local-handwriting-stand-up, huashu-art-motion, hyperframes, motion-prompt, muse-video-prompt-skill, remotion-create, remotion-maps, remotion-render, remotion-studio, local-threejs-turntable, local-video-series
 - 图片提示词：local-handwriting-stand-up, motion-prompt
 
 ## 自定义技能调用示例（一键复制）
@@ -161,6 +162,7 @@
 - local-tech-blog-visual：`用 $local-tech-blog-visual 帮我处理一下`
 - local-threejs-turntable：`用 $local-threejs-turntable 帮我处理一下`
 - local-wechat-publish-template：`用 $local-wechat-publish-template 帮我处理一下`
+- local-video-series：`用 $local-video-series 做下一集视频`
 - recovered-skill-notes：`用 $recovered-skill-notes 帮我处理一下`
 
 ## 附带盘点

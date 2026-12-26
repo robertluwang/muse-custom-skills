@@ -1,13 +1,13 @@
 {
   "summary": {
-    "total": 103,
+    "total": 104,
     "by_category": {
       "其他": 44,
       "编程开发": 6,
       "办公效率": 7,
       "信息搜索": 10,
       "生活服务": 11,
-      "视频制作": 13,
+      "视频制作": 14,
       "图片设计": 3,
       "自动化": 1,
       "AI 创作": 5,
@@ -15,7 +15,7 @@
       "技能管理": 1
     },
     "by_health": {
-      "green": 100,
+      "green": 101,
       "yellow": 3
     },
     "scanned_dirs": [
@@ -23,7 +23,7 @@
       "/home/hatch/workspace/custom-skills"
     ],
     "warnings": [],
-    "generated_at": "2026-12-25T16:50:00.955274+00:00",
+    "generated_at": "2026-12-26T02:51:49.815789+00:00",
     "note": "last_used/use_count 无调用记录来源时为 unknown，未做任何估算",
     "overlap_candidates": [
       {
@@ -39,7 +39,8 @@
           "remotion-maps",
           "remotion-render",
           "remotion-studio",
-          "local-threejs-turntable"
+          "local-threejs-turntable",
+          "local-video-series"
         ]
       },
       {
@@ -62,7 +63,7 @@
         "MEMORY.md"
       ]
     },
-    "custom_total": 44,
+    "custom_total": 45,
     "system_total": 59
   },
   "skills": [
@@ -2591,6 +2592,31 @@
       "source_url": "",
       "call_example": "用 $local-threejs-turntable 帮我处理一下",
       "context_size_hint_bytes": 6686,
+      "frontmatter_ok": true,
+      "last_used": "unknown",
+      "use_count": "unknown",
+      "health": "green",
+      "health_reasons": []
+    },
+    {
+      "name": "local-video-series",
+      "folder": "local-video-series",
+      "path": "/home/hatch/workspace/custom-skills/local-video-series",
+      "source_dir": "/home/hatch/workspace/custom-skills",
+      "description": "Produce a narrated explainer-video series as code — roadmap, per-episode script/storyboard/fact-pack/metadata docs, per-segment TTS, hold-frame rendering (Remotion/HyperFrames/ffmpeg), burned captions plus SRT, thumbnail, review gate, YouTube publish checklist, and correction re-uploads. Use when asked to start a video series, make the next episode, redo or correct a published episode, or file episode docs. Series layer only; rendering mechanics belong to your video-production skill.",
+      "category": "视频制作",
+      "skill_md_bytes": 8530,
+      "skill_md_modified": "2026-12-26T02:51:31.707492+00:00",
+      "has_scripts": false,
+      "has_references": true,
+      "has_templates": true,
+      "mentions_key_or_payment": false,
+      "source_type": "custom",
+      "intro": "Produce a narrated explainer-video series as code — roadmap, per-episode script/",
+      "intro_zh": "视频系列制作：路线图、每集脚本/分镜/事实包/元数据、逐段 TTS、hold-frame 渲染、字幕、审片门、YouTube 发布清单与纠错重传",
+      "source_url": "",
+      "call_example": "用 $local-video-series 做下一集视频",
+      "context_size_hint_bytes": 8530,
       "frontmatter_ok": true,
       "last_used": "unknown",
       "use_count": "unknown",

@@ -7,7 +7,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 
 ## Layout
 
-- `skills/` — the 44 custom skills, one folder each, as installed
+- `skills/` — the 45 custom skills, one folder each, as installed
 - `dashboard/` — skill inventory (`inventory.json` + `inventory.md`) that
   feeds the Muse skill management panel space
 - `scripts/refresh-inventory.sh` — regenerate the dashboard inventory
@@ -60,6 +60,7 @@ built and lives in `~/workspace/custom-skills/` on the Muse VM.
 | local-remotion-studio | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
 | local-remotion-upgrade | github.com/remotion-dev/skills @ 2d81424 (v4.0.551, official skills, all 14) | 2026-12-25 |
 | local-huashu-art-motion | github.com/alchaincyf/huashu-art-motion @ c781d1a (v1.3.2, MIT) | 2026-12-25 |
+| local-video-series | own-written, generalized from author's youtube-project series workflow | 2026-12-25 |
 
 Third-party skills keep their upstream `LICENSE` files in their folders.
 Skills with an `UPSTREAM.md` are pinned to the audited commit recorded
@@ -158,8 +159,8 @@ Local adaptations worth knowing:
 ## Dashboard
 
 The management panel is a Muse space (slug `ji-neng-guan-li-mian-ban`)
-seeded from `dashboard/inventory.json`: 103 skills at the 2026-12-25
-huashu-art-motion sync (59 built-in + 44 custom), health 100 green / 3 yellow
+seeded from `dashboard/inventory.json`: 104 skills at the 2026-12-25
+local-video-series sync (59 built-in + 45 custom), health 101 green / 3 yellow
 (first inventory was 72 skills, 70 green / 2 yellow). The panel supports
 search, category/source/health filters, stars and notes that persist
 across inventory refreshes. It is read-only toward skill files and has
